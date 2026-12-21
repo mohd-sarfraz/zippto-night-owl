@@ -1,0 +1,7 @@
+issue,rows_affected,how_detected,how_fixed,rows_before,rows_after
+Mixed UTC and IST timestamps,102224,created_at ends with 'Z' only for source_system = legacy_pos,Added 5h30m to UTC rows so every timestamp is IST,340249,340249
+City spelling variants,102359,"13 distinct spellings for 4 cities (20,665 rows also had trailing spaces)",strip + lowercase + mapping dictionary,340249,340249
+Duplicate order rows,3702,"order_id appears twice (1,133 exact copies; the rest differ only in city spelling or timestamp format)",Kept first row per order_id,340249,336547
+Test orders,900,is_test = True / customer C_TEST_QA / order_id starts with 'T',Removed (counted after de-duplication),336547,335647
+Refunds stored as negative rows,10005,"status = REFUNDED, gmv < 0, order_id ends with '-R'",Kept as separate rows (not counted as orders); linked to base order; night/day taken from base order,335647,335647
+Cancelled orders,8661,status = CANCELLED,"Kept in table, excluded from delivered-order analysis",335647,335647

@@ -224,3 +224,4 @@ __marimo__/
 
 # Raw competition data - never commit
 data/raw/
+data/clean/
