@@ -1,0 +1,2701 @@
+week,band,city,group,customers,repeat_customers
+Since launch (wk 9-16),All hours,All cities,All groups,37580,31717
+Since launch (wk 9-16),All hours,All cities,free_delivery,18882,15944
+Since launch (wk 9-16),All hours,All cities,control,18698,15773
+Since launch (wk 9-16),All hours,Bengaluru,All groups,12818,10793
+Since launch (wk 9-16),All hours,Bengaluru,free_delivery,6479,5462
+Since launch (wk 9-16),All hours,Bengaluru,control,6339,5331
+Since launch (wk 9-16),All hours,Gurugram,All groups,6776,5711
+Since launch (wk 9-16),All hours,Gurugram,free_delivery,3352,2839
+Since launch (wk 9-16),All hours,Gurugram,control,3424,2872
+Since launch (wk 9-16),All hours,Hyderabad,All groups,6702,5619
+Since launch (wk 9-16),All hours,Hyderabad,free_delivery,3356,2818
+Since launch (wk 9-16),All hours,Hyderabad,control,3346,2801
+Since launch (wk 9-16),All hours,Mumbai,All groups,11284,9594
+Since launch (wk 9-16),All hours,Mumbai,free_delivery,5695,4825
+Since launch (wk 9-16),All hours,Mumbai,control,5589,4769
+Since launch (wk 9-16),Night 00-04,All cities,All groups,8968,7687
+Since launch (wk 9-16),Night 00-04,All cities,free_delivery,4542,4002
+Since launch (wk 9-16),Night 00-04,All cities,control,4426,3685
+Since launch (wk 9-16),Night 00-04,Bengaluru,All groups,3089,2655
+Since launch (wk 9-16),Night 00-04,Bengaluru,free_delivery,1548,1376
+Since launch (wk 9-16),Night 00-04,Bengaluru,control,1541,1279
+Since launch (wk 9-16),Night 00-04,Gurugram,All groups,1583,1359
+Since launch (wk 9-16),Night 00-04,Gurugram,free_delivery,803,706
+Since launch (wk 9-16),Night 00-04,Gurugram,control,780,653
+Since launch (wk 9-16),Night 00-04,Hyderabad,All groups,1560,1321
+Since launch (wk 9-16),Night 00-04,Hyderabad,free_delivery,773,676
+Since launch (wk 9-16),Night 00-04,Hyderabad,control,787,645
+Since launch (wk 9-16),Night 00-04,Mumbai,All groups,2736,2352
+Since launch (wk 9-16),Night 00-04,Mumbai,free_delivery,1418,1244
+Since launch (wk 9-16),Night 00-04,Mumbai,control,1318,1108
+Since launch (wk 9-16),Day 06-24,All cities,All groups,36352,29155
+Since launch (wk 9-16),Day 06-24,All cities,free_delivery,18265,14646
+Since launch (wk 9-16),Day 06-24,All cities,control,18087,14509
+Since launch (wk 9-16),Day 06-24,Bengaluru,All groups,12393,9919
+Since launch (wk 9-16),Day 06-24,Bengaluru,free_delivery,6271,5038
+Since launch (wk 9-16),Day 06-24,Bengaluru,control,6122,4881
+Since launch (wk 9-16),Day 06-24,Gurugram,All groups,6557,5237
+Since launch (wk 9-16),Day 06-24,Gurugram,free_delivery,3244,2599
+Since launch (wk 9-16),Day 06-24,Gurugram,control,3313,2638
+Since launch (wk 9-16),Day 06-24,Hyderabad,All groups,6484,5146
+Since launch (wk 9-16),Day 06-24,Hyderabad,free_delivery,3249,2564
+Since launch (wk 9-16),Day 06-24,Hyderabad,control,3235,2582
+Since launch (wk 9-16),Day 06-24,Mumbai,All groups,10918,8853
+Since launch (wk 9-16),Day 06-24,Mumbai,free_delivery,5501,4445
+Since launch (wk 9-16),Day 06-24,Mumbai,control,5417,4408
+Since launch (wk 9-16),00-01,All cities,All groups,6846,3490
+Since launch (wk 9-16),00-01,All cities,free_delivery,3573,1890
+Since launch (wk 9-16),00-01,All cities,control,3273,1600
+Since launch (wk 9-16),00-01,Bengaluru,All groups,2385,1192
+Since launch (wk 9-16),00-01,Bengaluru,free_delivery,1217,633
+Since launch (wk 9-16),00-01,Bengaluru,control,1168,559
+Since launch (wk 9-16),00-01,Gurugram,All groups,1188,586
+Since launch (wk 9-16),00-01,Gurugram,free_delivery,623,328
+Since launch (wk 9-16),00-01,Gurugram,control,565,258
+Since launch (wk 9-16),00-01,Hyderabad,All groups,1193,625
+Since launch (wk 9-16),00-01,Hyderabad,free_delivery,621,329
+Since launch (wk 9-16),00-01,Hyderabad,control,572,296
+Since launch (wk 9-16),00-01,Mumbai,All groups,2080,1087
+Since launch (wk 9-16),00-01,Mumbai,free_delivery,1112,600
+Since launch (wk 9-16),00-01,Mumbai,control,968,487
+Since launch (wk 9-16),01-02,All cities,All groups,5702,2311
+Since launch (wk 9-16),01-02,All cities,free_delivery,3025,1288
+Since launch (wk 9-16),01-02,All cities,control,2677,1023
+Since launch (wk 9-16),01-02,Bengaluru,All groups,1974,772
+Since launch (wk 9-16),01-02,Bengaluru,free_delivery,1049,430
+Since launch (wk 9-16),01-02,Bengaluru,control,925,342
+Since launch (wk 9-16),01-02,Gurugram,All groups,1040,402
+Since launch (wk 9-16),01-02,Gurugram,free_delivery,561,228
+Since launch (wk 9-16),01-02,Gurugram,control,479,174
+Since launch (wk 9-16),01-02,Hyderabad,All groups,951,413
+Since launch (wk 9-16),01-02,Hyderabad,free_delivery,480,231
+Since launch (wk 9-16),01-02,Hyderabad,control,471,182
+Since launch (wk 9-16),01-02,Mumbai,All groups,1737,724
+Since launch (wk 9-16),01-02,Mumbai,free_delivery,935,399
+Since launch (wk 9-16),01-02,Mumbai,control,802,325
+Since launch (wk 9-16),02-03,All cities,All groups,4059,1040
+Since launch (wk 9-16),02-03,All cities,free_delivery,2106,572
+Since launch (wk 9-16),02-03,All cities,control,1953,468
+Since launch (wk 9-16),02-03,Bengaluru,All groups,1396,339
+Since launch (wk 9-16),02-03,Bengaluru,free_delivery,728,187
+Since launch (wk 9-16),02-03,Bengaluru,control,668,152
+Since launch (wk 9-16),02-03,Gurugram,All groups,724,207
+Since launch (wk 9-16),02-03,Gurugram,free_delivery,381,107
+Since launch (wk 9-16),02-03,Gurugram,control,343,100
+Since launch (wk 9-16),02-03,Hyderabad,All groups,723,176
+Since launch (wk 9-16),02-03,Hyderabad,free_delivery,349,92
+Since launch (wk 9-16),02-03,Hyderabad,control,374,84
+Since launch (wk 9-16),02-03,Mumbai,All groups,1216,318
+Since launch (wk 9-16),02-03,Mumbai,free_delivery,648,186
+Since launch (wk 9-16),02-03,Mumbai,control,568,132
+Since launch (wk 9-16),03-04,All cities,All groups,2523,390
+Since launch (wk 9-16),03-04,All cities,free_delivery,1343,223
+Since launch (wk 9-16),03-04,All cities,control,1180,167
+Since launch (wk 9-16),03-04,Bengaluru,All groups,879,124
+Since launch (wk 9-16),03-04,Bengaluru,free_delivery,452,73
+Since launch (wk 9-16),03-04,Bengaluru,control,427,51
+Since launch (wk 9-16),03-04,Gurugram,All groups,480,72
+Since launch (wk 9-16),03-04,Gurugram,free_delivery,261,38
+Since launch (wk 9-16),03-04,Gurugram,control,219,34
+Since launch (wk 9-16),03-04,Hyderabad,All groups,429,78
+Since launch (wk 9-16),03-04,Hyderabad,free_delivery,241,44
+Since launch (wk 9-16),03-04,Hyderabad,control,188,34
+Since launch (wk 9-16),03-04,Mumbai,All groups,735,116
+Since launch (wk 9-16),03-04,Mumbai,free_delivery,389,68
+Since launch (wk 9-16),03-04,Mumbai,control,346,48
+Since launch (wk 9-16),Morning 06-12,All cities,All groups,19477,7333
+Since launch (wk 9-16),Morning 06-12,All cities,free_delivery,9780,3691
+Since launch (wk 9-16),Morning 06-12,All cities,control,9697,3642
+Since launch (wk 9-16),Morning 06-12,Bengaluru,All groups,6588,2443
+Since launch (wk 9-16),Morning 06-12,Bengaluru,free_delivery,3374,1261
+Since launch (wk 9-16),Morning 06-12,Bengaluru,control,3214,1182
+Since launch (wk 9-16),Morning 06-12,Gurugram,All groups,3478,1309
+Since launch (wk 9-16),Morning 06-12,Gurugram,free_delivery,1705,645
+Since launch (wk 9-16),Morning 06-12,Gurugram,control,1773,664
+Since launch (wk 9-16),Morning 06-12,Hyderabad,All groups,3477,1335
+Since launch (wk 9-16),Morning 06-12,Hyderabad,free_delivery,1724,649
+Since launch (wk 9-16),Morning 06-12,Hyderabad,control,1753,686
+Since launch (wk 9-16),Morning 06-12,Mumbai,All groups,5934,2246
+Since launch (wk 9-16),Morning 06-12,Mumbai,free_delivery,2977,1136
+Since launch (wk 9-16),Morning 06-12,Mumbai,control,2957,1110
+Since launch (wk 9-16),Afternoon 12-18,All cities,All groups,25293,13022
+Since launch (wk 9-16),Afternoon 12-18,All cities,free_delivery,12643,6516
+Since launch (wk 9-16),Afternoon 12-18,All cities,control,12650,6506
+Since launch (wk 9-16),Afternoon 12-18,Bengaluru,All groups,8506,4347
+Since launch (wk 9-16),Afternoon 12-18,Bengaluru,free_delivery,4276,2212
+Since launch (wk 9-16),Afternoon 12-18,Bengaluru,control,4230,2135
+Since launch (wk 9-16),Afternoon 12-18,Gurugram,All groups,4598,2362
+Since launch (wk 9-16),Afternoon 12-18,Gurugram,free_delivery,2284,1173
+Since launch (wk 9-16),Afternoon 12-18,Gurugram,control,2314,1189
+Since launch (wk 9-16),Afternoon 12-18,Hyderabad,All groups,4466,2314
+Since launch (wk 9-16),Afternoon 12-18,Hyderabad,free_delivery,2190,1105
+Since launch (wk 9-16),Afternoon 12-18,Hyderabad,control,2276,1209
+Since launch (wk 9-16),Afternoon 12-18,Mumbai,All groups,7723,3999
+Since launch (wk 9-16),Afternoon 12-18,Mumbai,free_delivery,3893,2026
+Since launch (wk 9-16),Afternoon 12-18,Mumbai,control,3830,1973
+Since launch (wk 9-16),Evening 18-24,All cities,All groups,28476,16770
+Since launch (wk 9-16),Evening 18-24,All cities,free_delivery,14357,8466
+Since launch (wk 9-16),Evening 18-24,All cities,control,14119,8304
+Since launch (wk 9-16),Evening 18-24,Bengaluru,All groups,9732,5709
+Since launch (wk 9-16),Evening 18-24,Bengaluru,free_delivery,4947,2931
+Since launch (wk 9-16),Evening 18-24,Bengaluru,control,4785,2778
+Since launch (wk 9-16),Evening 18-24,Gurugram,All groups,5117,2956
+Since launch (wk 9-16),Evening 18-24,Gurugram,free_delivery,2559,1459
+Since launch (wk 9-16),Evening 18-24,Gurugram,control,2558,1497
+Since launch (wk 9-16),Evening 18-24,Hyderabad,All groups,5063,2957
+Since launch (wk 9-16),Evening 18-24,Hyderabad,free_delivery,2514,1473
+Since launch (wk 9-16),Evening 18-24,Hyderabad,control,2549,1484
+Since launch (wk 9-16),Evening 18-24,Mumbai,All groups,8564,5148
+Since launch (wk 9-16),Evening 18-24,Mumbai,free_delivery,4337,2603
+Since launch (wk 9-16),Evening 18-24,Mumbai,control,4227,2545
+All 16 weeks,All hours,All cities,All groups,40334,37611
+All 16 weeks,All hours,All cities,free_delivery,20308,18986
+All 16 weeks,All hours,All cities,control,20026,18625
+All 16 weeks,All hours,Bengaluru,All groups,13778,12825
+All 16 weeks,All hours,Bengaluru,free_delivery,6987,6513
+All 16 weeks,All hours,Bengaluru,control,6791,6312
+All 16 weeks,All hours,Gurugram,All groups,7246,6769
+All 16 weeks,All hours,Gurugram,free_delivery,3589,3368
+All 16 weeks,All hours,Gurugram,control,3657,3401
+All 16 weeks,All hours,Hyderabad,All groups,7185,6685
+All 16 weeks,All hours,Hyderabad,free_delivery,3594,3362
+All 16 weeks,All hours,Hyderabad,control,3591,3323
+All 16 weeks,All hours,Mumbai,All groups,12125,11332
+All 16 weeks,All hours,Mumbai,free_delivery,6138,5743
+All 16 weeks,All hours,Mumbai,control,5987,5589
+All 16 weeks,Night 00-04,All cities,All groups,8968,7687
+All 16 weeks,Night 00-04,All cities,free_delivery,4542,4002
+All 16 weeks,Night 00-04,All cities,control,4426,3685
+All 16 weeks,Night 00-04,Bengaluru,All groups,3089,2655
+All 16 weeks,Night 00-04,Bengaluru,free_delivery,1548,1376
+All 16 weeks,Night 00-04,Bengaluru,control,1541,1279
+All 16 weeks,Night 00-04,Gurugram,All groups,1583,1359
+All 16 weeks,Night 00-04,Gurugram,free_delivery,803,706
+All 16 weeks,Night 00-04,Gurugram,control,780,653
+All 16 weeks,Night 00-04,Hyderabad,All groups,1560,1321
+All 16 weeks,Night 00-04,Hyderabad,free_delivery,773,676
+All 16 weeks,Night 00-04,Hyderabad,control,787,645
+All 16 weeks,Night 00-04,Mumbai,All groups,2736,2352
+All 16 weeks,Night 00-04,Mumbai,free_delivery,1418,1244
+All 16 weeks,Night 00-04,Mumbai,control,1318,1108
+All 16 weeks,Day 06-24,All cities,All groups,39849,36514
+All 16 weeks,Day 06-24,All cities,free_delivery,20047,18454
+All 16 weeks,Day 06-24,All cities,control,19802,18060
+All 16 weeks,Day 06-24,Bengaluru,All groups,13614,12439
+All 16 weeks,Day 06-24,Bengaluru,free_delivery,6898,6335
+All 16 weeks,Day 06-24,Bengaluru,control,6716,6104
+All 16 weeks,Day 06-24,Gurugram,All groups,7155,6573
+All 16 weeks,Day 06-24,Gurugram,free_delivery,3546,3271
+All 16 weeks,Day 06-24,Gurugram,control,3609,3302
+All 16 weeks,Day 06-24,Hyderabad,All groups,7105,6488
+All 16 weeks,Day 06-24,Hyderabad,free_delivery,3551,3262
+All 16 weeks,Day 06-24,Hyderabad,control,3554,3226
+All 16 weeks,Day 06-24,Mumbai,All groups,11975,11014
+All 16 weeks,Day 06-24,Mumbai,free_delivery,6052,5586
+All 16 weeks,Day 06-24,Mumbai,control,5923,5428
+All 16 weeks,00-01,All cities,All groups,6846,3490
+All 16 weeks,00-01,All cities,free_delivery,3573,1890
+All 16 weeks,00-01,All cities,control,3273,1600
+All 16 weeks,00-01,Bengaluru,All groups,2385,1192
+All 16 weeks,00-01,Bengaluru,free_delivery,1217,633
+All 16 weeks,00-01,Bengaluru,control,1168,559
+All 16 weeks,00-01,Gurugram,All groups,1188,586
+All 16 weeks,00-01,Gurugram,free_delivery,623,328
+All 16 weeks,00-01,Gurugram,control,565,258
+All 16 weeks,00-01,Hyderabad,All groups,1193,625
+All 16 weeks,00-01,Hyderabad,free_delivery,621,329
+All 16 weeks,00-01,Hyderabad,control,572,296
+All 16 weeks,00-01,Mumbai,All groups,2080,1087
+All 16 weeks,00-01,Mumbai,free_delivery,1112,600
+All 16 weeks,00-01,Mumbai,control,968,487
+All 16 weeks,01-02,All cities,All groups,5702,2311
+All 16 weeks,01-02,All cities,free_delivery,3025,1288
+All 16 weeks,01-02,All cities,control,2677,1023
+All 16 weeks,01-02,Bengaluru,All groups,1974,772
+All 16 weeks,01-02,Bengaluru,free_delivery,1049,430
+All 16 weeks,01-02,Bengaluru,control,925,342
+All 16 weeks,01-02,Gurugram,All groups,1040,402
+All 16 weeks,01-02,Gurugram,free_delivery,561,228
+All 16 weeks,01-02,Gurugram,control,479,174
+All 16 weeks,01-02,Hyderabad,All groups,951,413
+All 16 weeks,01-02,Hyderabad,free_delivery,480,231
+All 16 weeks,01-02,Hyderabad,control,471,182
+All 16 weeks,01-02,Mumbai,All groups,1737,724
+All 16 weeks,01-02,Mumbai,free_delivery,935,399
+All 16 weeks,01-02,Mumbai,control,802,325
+All 16 weeks,02-03,All cities,All groups,4059,1040
+All 16 weeks,02-03,All cities,free_delivery,2106,572
+All 16 weeks,02-03,All cities,control,1953,468
+All 16 weeks,02-03,Bengaluru,All groups,1396,339
+All 16 weeks,02-03,Bengaluru,free_delivery,728,187
+All 16 weeks,02-03,Bengaluru,control,668,152
+All 16 weeks,02-03,Gurugram,All groups,724,207
+All 16 weeks,02-03,Gurugram,free_delivery,381,107
+All 16 weeks,02-03,Gurugram,control,343,100
+All 16 weeks,02-03,Hyderabad,All groups,723,176
+All 16 weeks,02-03,Hyderabad,free_delivery,349,92
+All 16 weeks,02-03,Hyderabad,control,374,84
+All 16 weeks,02-03,Mumbai,All groups,1216,318
+All 16 weeks,02-03,Mumbai,free_delivery,648,186
+All 16 weeks,02-03,Mumbai,control,568,132
+All 16 weeks,03-04,All cities,All groups,2523,390
+All 16 weeks,03-04,All cities,free_delivery,1343,223
+All 16 weeks,03-04,All cities,control,1180,167
+All 16 weeks,03-04,Bengaluru,All groups,879,124
+All 16 weeks,03-04,Bengaluru,free_delivery,452,73
+All 16 weeks,03-04,Bengaluru,control,427,51
+All 16 weeks,03-04,Gurugram,All groups,480,72
+All 16 weeks,03-04,Gurugram,free_delivery,261,38
+All 16 weeks,03-04,Gurugram,control,219,34
+All 16 weeks,03-04,Hyderabad,All groups,429,78
+All 16 weeks,03-04,Hyderabad,free_delivery,241,44
+All 16 weeks,03-04,Hyderabad,control,188,34
+All 16 weeks,03-04,Mumbai,All groups,735,116
+All 16 weeks,03-04,Mumbai,free_delivery,389,68
+All 16 weeks,03-04,Mumbai,control,346,48
+All 16 weeks,Morning 06-12,All cities,All groups,27976,16027
+All 16 weeks,Morning 06-12,All cities,free_delivery,14089,8032
+All 16 weeks,Morning 06-12,All cities,control,13887,7995
+All 16 weeks,Morning 06-12,Bengaluru,All groups,9504,5369
+All 16 weeks,Morning 06-12,Bengaluru,free_delivery,4833,2743
+All 16 weeks,Morning 06-12,Bengaluru,control,4671,2626
+All 16 weeks,Morning 06-12,Gurugram,All groups,4970,2870
+All 16 weeks,Morning 06-12,Gurugram,free_delivery,2457,1397
+All 16 weeks,Morning 06-12,Gurugram,control,2513,1473
+All 16 weeks,Morning 06-12,Hyderabad,All groups,5012,2906
+All 16 weeks,Morning 06-12,Hyderabad,free_delivery,2510,1427
+All 16 weeks,Morning 06-12,Hyderabad,control,2502,1479
+All 16 weeks,Morning 06-12,Mumbai,All groups,8490,4882
+All 16 weeks,Morning 06-12,Mumbai,free_delivery,4289,2465
+All 16 weeks,Morning 06-12,Mumbai,control,4201,2417
+All 16 weeks,Afternoon 12-18,All cities,All groups,32997,23387
+All 16 weeks,Afternoon 12-18,All cities,free_delivery,16609,11731
+All 16 weeks,Afternoon 12-18,All cities,control,16388,11656
+All 16 weeks,Afternoon 12-18,Bengaluru,All groups,11183,7901
+All 16 weeks,Afternoon 12-18,Bengaluru,free_delivery,5659,3981
+All 16 weeks,Afternoon 12-18,Bengaluru,control,5524,3920
+All 16 weeks,Afternoon 12-18,Gurugram,All groups,5937,4239
+All 16 weeks,Afternoon 12-18,Gurugram,free_delivery,2944,2111
+All 16 weeks,Afternoon 12-18,Gurugram,control,2993,2128
+All 16 weeks,Afternoon 12-18,Hyderabad,All groups,5849,4121
+All 16 weeks,Afternoon 12-18,Hyderabad,free_delivery,2924,2014
+All 16 weeks,Afternoon 12-18,Hyderabad,control,2925,2107
+All 16 weeks,Afternoon 12-18,Mumbai,All groups,10028,7126
+All 16 weeks,Afternoon 12-18,Mumbai,free_delivery,5082,3625
+All 16 weeks,Afternoon 12-18,Mumbai,control,4946,3501
+All 16 weeks,Evening 18-24,All cities,All groups,35359,27472
+All 16 weeks,Evening 18-24,All cities,free_delivery,17851,13844
+All 16 weeks,Evening 18-24,All cities,control,17508,13628
+All 16 weeks,Evening 18-24,Bengaluru,All groups,12049,9375
+All 16 weeks,Evening 18-24,Bengaluru,free_delivery,6143,4781
+All 16 weeks,Evening 18-24,Bengaluru,control,5906,4594
+All 16 weeks,Evening 18-24,Gurugram,All groups,6397,4939
+All 16 weeks,Evening 18-24,Gurugram,free_delivery,3180,2460
+All 16 weeks,Evening 18-24,Gurugram,control,3217,2479
+All 16 weeks,Evening 18-24,Hyderabad,All groups,6283,4843
+All 16 weeks,Evening 18-24,Hyderabad,free_delivery,3135,2426
+All 16 weeks,Evening 18-24,Hyderabad,control,3148,2417
+All 16 weeks,Evening 18-24,Mumbai,All groups,10630,8315
+All 16 weeks,Evening 18-24,Mumbai,free_delivery,5393,4177
+All 16 weeks,Evening 18-24,Mumbai,control,5237,4138
+Week 1,All hours,All cities,All groups,13444,3506
+Week 1,All hours,All cities,free_delivery,6737,1737
+Week 1,All hours,All cities,control,6707,1769
+Week 1,All hours,Bengaluru,All groups,4539,1208
+Week 1,All hours,Bengaluru,free_delivery,2307,597
+Week 1,All hours,Bengaluru,control,2232,611
+Week 1,All hours,Gurugram,All groups,2420,644
+Week 1,All hours,Gurugram,free_delivery,1177,330
+Week 1,All hours,Gurugram,control,1243,314
+Week 1,All hours,Hyderabad,All groups,2343,613
+Week 1,All hours,Hyderabad,free_delivery,1171,292
+Week 1,All hours,Hyderabad,control,1172,321
+Week 1,All hours,Mumbai,All groups,4142,1041
+Week 1,All hours,Mumbai,free_delivery,2082,518
+Week 1,All hours,Mumbai,control,2060,523
+Week 1,Night 00-04,All cities,All groups,0,0
+Week 1,Night 00-04,All cities,free_delivery,0,0
+Week 1,Night 00-04,All cities,control,0,0
+Week 1,Night 00-04,Bengaluru,All groups,0,0
+Week 1,Night 00-04,Bengaluru,free_delivery,0,0
+Week 1,Night 00-04,Bengaluru,control,0,0
+Week 1,Night 00-04,Gurugram,All groups,0,0
+Week 1,Night 00-04,Gurugram,free_delivery,0,0
+Week 1,Night 00-04,Gurugram,control,0,0
+Week 1,Night 00-04,Hyderabad,All groups,0,0
+Week 1,Night 00-04,Hyderabad,free_delivery,0,0
+Week 1,Night 00-04,Hyderabad,control,0,0
+Week 1,Night 00-04,Mumbai,All groups,0,0
+Week 1,Night 00-04,Mumbai,free_delivery,0,0
+Week 1,Night 00-04,Mumbai,control,0,0
+Week 1,Day 06-24,All cities,All groups,13444,3506
+Week 1,Day 06-24,All cities,free_delivery,6737,1737
+Week 1,Day 06-24,All cities,control,6707,1769
+Week 1,Day 06-24,Bengaluru,All groups,4539,1208
+Week 1,Day 06-24,Bengaluru,free_delivery,2307,597
+Week 1,Day 06-24,Bengaluru,control,2232,611
+Week 1,Day 06-24,Gurugram,All groups,2420,644
+Week 1,Day 06-24,Gurugram,free_delivery,1177,330
+Week 1,Day 06-24,Gurugram,control,1243,314
+Week 1,Day 06-24,Hyderabad,All groups,2343,613
+Week 1,Day 06-24,Hyderabad,free_delivery,1171,292
+Week 1,Day 06-24,Hyderabad,control,1172,321
+Week 1,Day 06-24,Mumbai,All groups,4142,1041
+Week 1,Day 06-24,Mumbai,free_delivery,2082,518
+Week 1,Day 06-24,Mumbai,control,2060,523
+Week 1,00-01,All cities,All groups,0,0
+Week 1,00-01,All cities,free_delivery,0,0
+Week 1,00-01,All cities,control,0,0
+Week 1,00-01,Bengaluru,All groups,0,0
+Week 1,00-01,Bengaluru,free_delivery,0,0
+Week 1,00-01,Bengaluru,control,0,0
+Week 1,00-01,Gurugram,All groups,0,0
+Week 1,00-01,Gurugram,free_delivery,0,0
+Week 1,00-01,Gurugram,control,0,0
+Week 1,00-01,Hyderabad,All groups,0,0
+Week 1,00-01,Hyderabad,free_delivery,0,0
+Week 1,00-01,Hyderabad,control,0,0
+Week 1,00-01,Mumbai,All groups,0,0
+Week 1,00-01,Mumbai,free_delivery,0,0
+Week 1,00-01,Mumbai,control,0,0
+Week 1,01-02,All cities,All groups,0,0
+Week 1,01-02,All cities,free_delivery,0,0
+Week 1,01-02,All cities,control,0,0
+Week 1,01-02,Bengaluru,All groups,0,0
+Week 1,01-02,Bengaluru,free_delivery,0,0
+Week 1,01-02,Bengaluru,control,0,0
+Week 1,01-02,Gurugram,All groups,0,0
+Week 1,01-02,Gurugram,free_delivery,0,0
+Week 1,01-02,Gurugram,control,0,0
+Week 1,01-02,Hyderabad,All groups,0,0
+Week 1,01-02,Hyderabad,free_delivery,0,0
+Week 1,01-02,Hyderabad,control,0,0
+Week 1,01-02,Mumbai,All groups,0,0
+Week 1,01-02,Mumbai,free_delivery,0,0
+Week 1,01-02,Mumbai,control,0,0
+Week 1,02-03,All cities,All groups,0,0
+Week 1,02-03,All cities,free_delivery,0,0
+Week 1,02-03,All cities,control,0,0
+Week 1,02-03,Bengaluru,All groups,0,0
+Week 1,02-03,Bengaluru,free_delivery,0,0
+Week 1,02-03,Bengaluru,control,0,0
+Week 1,02-03,Gurugram,All groups,0,0
+Week 1,02-03,Gurugram,free_delivery,0,0
+Week 1,02-03,Gurugram,control,0,0
+Week 1,02-03,Hyderabad,All groups,0,0
+Week 1,02-03,Hyderabad,free_delivery,0,0
+Week 1,02-03,Hyderabad,control,0,0
+Week 1,02-03,Mumbai,All groups,0,0
+Week 1,02-03,Mumbai,free_delivery,0,0
+Week 1,02-03,Mumbai,control,0,0
+Week 1,03-04,All cities,All groups,0,0
+Week 1,03-04,All cities,free_delivery,0,0
+Week 1,03-04,All cities,control,0,0
+Week 1,03-04,Bengaluru,All groups,0,0
+Week 1,03-04,Bengaluru,free_delivery,0,0
+Week 1,03-04,Bengaluru,control,0,0
+Week 1,03-04,Gurugram,All groups,0,0
+Week 1,03-04,Gurugram,free_delivery,0,0
+Week 1,03-04,Gurugram,control,0,0
+Week 1,03-04,Hyderabad,All groups,0,0
+Week 1,03-04,Hyderabad,free_delivery,0,0
+Week 1,03-04,Hyderabad,control,0,0
+Week 1,03-04,Mumbai,All groups,0,0
+Week 1,03-04,Mumbai,free_delivery,0,0
+Week 1,03-04,Mumbai,control,0,0
+Week 1,Morning 06-12,All cities,All groups,3608,225
+Week 1,Morning 06-12,All cities,free_delivery,1787,119
+Week 1,Morning 06-12,All cities,control,1821,106
+Week 1,Morning 06-12,Bengaluru,All groups,1201,78
+Week 1,Morning 06-12,Bengaluru,free_delivery,606,40
+Week 1,Morning 06-12,Bengaluru,control,595,38
+Week 1,Morning 06-12,Gurugram,All groups,635,41
+Week 1,Morning 06-12,Gurugram,free_delivery,298,20
+Week 1,Morning 06-12,Gurugram,control,337,21
+Week 1,Morning 06-12,Hyderabad,All groups,647,33
+Week 1,Morning 06-12,Hyderabad,free_delivery,320,20
+Week 1,Morning 06-12,Hyderabad,control,327,13
+Week 1,Morning 06-12,Mumbai,All groups,1125,73
+Week 1,Morning 06-12,Mumbai,free_delivery,563,39
+Week 1,Morning 06-12,Mumbai,control,562,34
+Week 1,Afternoon 12-18,All cities,All groups,5550,588
+Week 1,Afternoon 12-18,All cities,free_delivery,2800,301
+Week 1,Afternoon 12-18,All cities,control,2750,287
+Week 1,Afternoon 12-18,Bengaluru,All groups,1916,220
+Week 1,Afternoon 12-18,Bengaluru,free_delivery,965,112
+Week 1,Afternoon 12-18,Bengaluru,control,951,108
+Week 1,Afternoon 12-18,Gurugram,All groups,1001,95
+Week 1,Afternoon 12-18,Gurugram,free_delivery,498,50
+Week 1,Afternoon 12-18,Gurugram,control,503,45
+Week 1,Afternoon 12-18,Hyderabad,All groups,952,99
+Week 1,Afternoon 12-18,Hyderabad,free_delivery,486,49
+Week 1,Afternoon 12-18,Hyderabad,control,466,50
+Week 1,Afternoon 12-18,Mumbai,All groups,1681,174
+Week 1,Afternoon 12-18,Mumbai,free_delivery,851,90
+Week 1,Afternoon 12-18,Mumbai,control,830,84
+Week 1,Evening 18-24,All cities,All groups,6888,901
+Week 1,Evening 18-24,All cities,free_delivery,3442,435
+Week 1,Evening 18-24,All cities,control,3446,466
+Week 1,Evening 18-24,Bengaluru,All groups,2296,311
+Week 1,Evening 18-24,Bengaluru,free_delivery,1164,153
+Week 1,Evening 18-24,Bengaluru,control,1132,158
+Week 1,Evening 18-24,Gurugram,All groups,1266,156
+Week 1,Evening 18-24,Gurugram,free_delivery,638,73
+Week 1,Evening 18-24,Gurugram,control,628,83
+Week 1,Evening 18-24,Hyderabad,All groups,1208,171
+Week 1,Evening 18-24,Hyderabad,free_delivery,585,82
+Week 1,Evening 18-24,Hyderabad,control,623,89
+Week 1,Evening 18-24,Mumbai,All groups,2118,263
+Week 1,Evening 18-24,Mumbai,free_delivery,1055,127
+Week 1,Evening 18-24,Mumbai,control,1063,136
+Week 2,All hours,All cities,All groups,13467,3385
+Week 2,All hours,All cities,free_delivery,6847,1734
+Week 2,All hours,All cities,control,6620,1651
+Week 2,All hours,Bengaluru,All groups,4509,1175
+Week 2,All hours,Bengaluru,free_delivery,2285,604
+Week 2,All hours,Bengaluru,control,2224,571
+Week 2,All hours,Gurugram,All groups,2398,594
+Week 2,All hours,Gurugram,free_delivery,1213,280
+Week 2,All hours,Gurugram,control,1185,314
+Week 2,All hours,Hyderabad,All groups,2441,585
+Week 2,All hours,Hyderabad,free_delivery,1247,304
+Week 2,All hours,Hyderabad,control,1194,281
+Week 2,All hours,Mumbai,All groups,4119,1031
+Week 2,All hours,Mumbai,free_delivery,2102,546
+Week 2,All hours,Mumbai,control,2017,485
+Week 2,Night 00-04,All cities,All groups,0,0
+Week 2,Night 00-04,All cities,free_delivery,0,0
+Week 2,Night 00-04,All cities,control,0,0
+Week 2,Night 00-04,Bengaluru,All groups,0,0
+Week 2,Night 00-04,Bengaluru,free_delivery,0,0
+Week 2,Night 00-04,Bengaluru,control,0,0
+Week 2,Night 00-04,Gurugram,All groups,0,0
+Week 2,Night 00-04,Gurugram,free_delivery,0,0
+Week 2,Night 00-04,Gurugram,control,0,0
+Week 2,Night 00-04,Hyderabad,All groups,0,0
+Week 2,Night 00-04,Hyderabad,free_delivery,0,0
+Week 2,Night 00-04,Hyderabad,control,0,0
+Week 2,Night 00-04,Mumbai,All groups,0,0
+Week 2,Night 00-04,Mumbai,free_delivery,0,0
+Week 2,Night 00-04,Mumbai,control,0,0
+Week 2,Day 06-24,All cities,All groups,13467,3385
+Week 2,Day 06-24,All cities,free_delivery,6847,1734
+Week 2,Day 06-24,All cities,control,6620,1651
+Week 2,Day 06-24,Bengaluru,All groups,4509,1175
+Week 2,Day 06-24,Bengaluru,free_delivery,2285,604
+Week 2,Day 06-24,Bengaluru,control,2224,571
+Week 2,Day 06-24,Gurugram,All groups,2398,594
+Week 2,Day 06-24,Gurugram,free_delivery,1213,280
+Week 2,Day 06-24,Gurugram,control,1185,314
+Week 2,Day 06-24,Hyderabad,All groups,2441,585
+Week 2,Day 06-24,Hyderabad,free_delivery,1247,304
+Week 2,Day 06-24,Hyderabad,control,1194,281
+Week 2,Day 06-24,Mumbai,All groups,4119,1031
+Week 2,Day 06-24,Mumbai,free_delivery,2102,546
+Week 2,Day 06-24,Mumbai,control,2017,485
+Week 2,00-01,All cities,All groups,0,0
+Week 2,00-01,All cities,free_delivery,0,0
+Week 2,00-01,All cities,control,0,0
+Week 2,00-01,Bengaluru,All groups,0,0
+Week 2,00-01,Bengaluru,free_delivery,0,0
+Week 2,00-01,Bengaluru,control,0,0
+Week 2,00-01,Gurugram,All groups,0,0
+Week 2,00-01,Gurugram,free_delivery,0,0
+Week 2,00-01,Gurugram,control,0,0
+Week 2,00-01,Hyderabad,All groups,0,0
+Week 2,00-01,Hyderabad,free_delivery,0,0
+Week 2,00-01,Hyderabad,control,0,0
+Week 2,00-01,Mumbai,All groups,0,0
+Week 2,00-01,Mumbai,free_delivery,0,0
+Week 2,00-01,Mumbai,control,0,0
+Week 2,01-02,All cities,All groups,0,0
+Week 2,01-02,All cities,free_delivery,0,0
+Week 2,01-02,All cities,control,0,0
+Week 2,01-02,Bengaluru,All groups,0,0
+Week 2,01-02,Bengaluru,free_delivery,0,0
+Week 2,01-02,Bengaluru,control,0,0
+Week 2,01-02,Gurugram,All groups,0,0
+Week 2,01-02,Gurugram,free_delivery,0,0
+Week 2,01-02,Gurugram,control,0,0
+Week 2,01-02,Hyderabad,All groups,0,0
+Week 2,01-02,Hyderabad,free_delivery,0,0
+Week 2,01-02,Hyderabad,control,0,0
+Week 2,01-02,Mumbai,All groups,0,0
+Week 2,01-02,Mumbai,free_delivery,0,0
+Week 2,01-02,Mumbai,control,0,0
+Week 2,02-03,All cities,All groups,0,0
+Week 2,02-03,All cities,free_delivery,0,0
+Week 2,02-03,All cities,control,0,0
+Week 2,02-03,Bengaluru,All groups,0,0
+Week 2,02-03,Bengaluru,free_delivery,0,0
+Week 2,02-03,Bengaluru,control,0,0
+Week 2,02-03,Gurugram,All groups,0,0
+Week 2,02-03,Gurugram,free_delivery,0,0
+Week 2,02-03,Gurugram,control,0,0
+Week 2,02-03,Hyderabad,All groups,0,0
+Week 2,02-03,Hyderabad,free_delivery,0,0
+Week 2,02-03,Hyderabad,control,0,0
+Week 2,02-03,Mumbai,All groups,0,0
+Week 2,02-03,Mumbai,free_delivery,0,0
+Week 2,02-03,Mumbai,control,0,0
+Week 2,03-04,All cities,All groups,0,0
+Week 2,03-04,All cities,free_delivery,0,0
+Week 2,03-04,All cities,control,0,0
+Week 2,03-04,Bengaluru,All groups,0,0
+Week 2,03-04,Bengaluru,free_delivery,0,0
+Week 2,03-04,Bengaluru,control,0,0
+Week 2,03-04,Gurugram,All groups,0,0
+Week 2,03-04,Gurugram,free_delivery,0,0
+Week 2,03-04,Gurugram,control,0,0
+Week 2,03-04,Hyderabad,All groups,0,0
+Week 2,03-04,Hyderabad,free_delivery,0,0
+Week 2,03-04,Hyderabad,control,0,0
+Week 2,03-04,Mumbai,All groups,0,0
+Week 2,03-04,Mumbai,free_delivery,0,0
+Week 2,03-04,Mumbai,control,0,0
+Week 2,Morning 06-12,All cities,All groups,3467,222
+Week 2,Morning 06-12,All cities,free_delivery,1750,121
+Week 2,Morning 06-12,All cities,control,1717,101
+Week 2,Morning 06-12,Bengaluru,All groups,1147,76
+Week 2,Morning 06-12,Bengaluru,free_delivery,569,47
+Week 2,Morning 06-12,Bengaluru,control,578,29
+Week 2,Morning 06-12,Gurugram,All groups,629,39
+Week 2,Morning 06-12,Gurugram,free_delivery,306,17
+Week 2,Morning 06-12,Gurugram,control,323,22
+Week 2,Morning 06-12,Hyderabad,All groups,631,41
+Week 2,Morning 06-12,Hyderabad,free_delivery,331,25
+Week 2,Morning 06-12,Hyderabad,control,300,16
+Week 2,Morning 06-12,Mumbai,All groups,1060,66
+Week 2,Morning 06-12,Mumbai,free_delivery,544,32
+Week 2,Morning 06-12,Mumbai,control,516,34
+Week 2,Afternoon 12-18,All cities,All groups,5566,566
+Week 2,Afternoon 12-18,All cities,free_delivery,2828,282
+Week 2,Afternoon 12-18,All cities,control,2738,284
+Week 2,Afternoon 12-18,Bengaluru,All groups,1886,204
+Week 2,Afternoon 12-18,Bengaluru,free_delivery,925,100
+Week 2,Afternoon 12-18,Bengaluru,control,961,104
+Week 2,Afternoon 12-18,Gurugram,All groups,980,103
+Week 2,Afternoon 12-18,Gurugram,free_delivery,512,47
+Week 2,Afternoon 12-18,Gurugram,control,468,56
+Week 2,Afternoon 12-18,Hyderabad,All groups,1043,92
+Week 2,Afternoon 12-18,Hyderabad,free_delivery,525,47
+Week 2,Afternoon 12-18,Hyderabad,control,518,45
+Week 2,Afternoon 12-18,Mumbai,All groups,1657,167
+Week 2,Afternoon 12-18,Mumbai,free_delivery,866,88
+Week 2,Afternoon 12-18,Mumbai,control,791,79
+Week 2,Evening 18-24,All cities,All groups,6951,890
+Week 2,Evening 18-24,All cities,free_delivery,3561,459
+Week 2,Evening 18-24,All cities,control,3390,431
+Week 2,Evening 18-24,Bengaluru,All groups,2324,320
+Week 2,Evening 18-24,Bengaluru,free_delivery,1214,170
+Week 2,Evening 18-24,Bengaluru,control,1110,150
+Week 2,Evening 18-24,Gurugram,All groups,1245,144
+Week 2,Evening 18-24,Gurugram,free_delivery,611,71
+Week 2,Evening 18-24,Gurugram,control,634,73
+Week 2,Evening 18-24,Hyderabad,All groups,1211,153
+Week 2,Evening 18-24,Hyderabad,free_delivery,623,79
+Week 2,Evening 18-24,Hyderabad,control,588,74
+Week 2,Evening 18-24,Mumbai,All groups,2171,273
+Week 2,Evening 18-24,Mumbai,free_delivery,1113,139
+Week 2,Evening 18-24,Mumbai,control,1058,134
+Week 3,All hours,All cities,All groups,13476,3424
+Week 3,All hours,All cities,free_delivery,6810,1749
+Week 3,All hours,All cities,control,6666,1675
+Week 3,All hours,Bengaluru,All groups,4583,1163
+Week 3,All hours,Bengaluru,free_delivery,2312,595
+Week 3,All hours,Bengaluru,control,2271,568
+Week 3,All hours,Gurugram,All groups,2434,603
+Week 3,All hours,Gurugram,free_delivery,1245,318
+Week 3,All hours,Gurugram,control,1189,285
+Week 3,All hours,Hyderabad,All groups,2382,641
+Week 3,All hours,Hyderabad,free_delivery,1177,316
+Week 3,All hours,Hyderabad,control,1205,325
+Week 3,All hours,Mumbai,All groups,4077,1017
+Week 3,All hours,Mumbai,free_delivery,2076,520
+Week 3,All hours,Mumbai,control,2001,497
+Week 3,Night 00-04,All cities,All groups,0,0
+Week 3,Night 00-04,All cities,free_delivery,0,0
+Week 3,Night 00-04,All cities,control,0,0
+Week 3,Night 00-04,Bengaluru,All groups,0,0
+Week 3,Night 00-04,Bengaluru,free_delivery,0,0
+Week 3,Night 00-04,Bengaluru,control,0,0
+Week 3,Night 00-04,Gurugram,All groups,0,0
+Week 3,Night 00-04,Gurugram,free_delivery,0,0
+Week 3,Night 00-04,Gurugram,control,0,0
+Week 3,Night 00-04,Hyderabad,All groups,0,0
+Week 3,Night 00-04,Hyderabad,free_delivery,0,0
+Week 3,Night 00-04,Hyderabad,control,0,0
+Week 3,Night 00-04,Mumbai,All groups,0,0
+Week 3,Night 00-04,Mumbai,free_delivery,0,0
+Week 3,Night 00-04,Mumbai,control,0,0
+Week 3,Day 06-24,All cities,All groups,13476,3424
+Week 3,Day 06-24,All cities,free_delivery,6810,1749
+Week 3,Day 06-24,All cities,control,6666,1675
+Week 3,Day 06-24,Bengaluru,All groups,4583,1163
+Week 3,Day 06-24,Bengaluru,free_delivery,2312,595
+Week 3,Day 06-24,Bengaluru,control,2271,568
+Week 3,Day 06-24,Gurugram,All groups,2434,603
+Week 3,Day 06-24,Gurugram,free_delivery,1245,318
+Week 3,Day 06-24,Gurugram,control,1189,285
+Week 3,Day 06-24,Hyderabad,All groups,2382,641
+Week 3,Day 06-24,Hyderabad,free_delivery,1177,316
+Week 3,Day 06-24,Hyderabad,control,1205,325
+Week 3,Day 06-24,Mumbai,All groups,4077,1017
+Week 3,Day 06-24,Mumbai,free_delivery,2076,520
+Week 3,Day 06-24,Mumbai,control,2001,497
+Week 3,00-01,All cities,All groups,0,0
+Week 3,00-01,All cities,free_delivery,0,0
+Week 3,00-01,All cities,control,0,0
+Week 3,00-01,Bengaluru,All groups,0,0
+Week 3,00-01,Bengaluru,free_delivery,0,0
+Week 3,00-01,Bengaluru,control,0,0
+Week 3,00-01,Gurugram,All groups,0,0
+Week 3,00-01,Gurugram,free_delivery,0,0
+Week 3,00-01,Gurugram,control,0,0
+Week 3,00-01,Hyderabad,All groups,0,0
+Week 3,00-01,Hyderabad,free_delivery,0,0
+Week 3,00-01,Hyderabad,control,0,0
+Week 3,00-01,Mumbai,All groups,0,0
+Week 3,00-01,Mumbai,free_delivery,0,0
+Week 3,00-01,Mumbai,control,0,0
+Week 3,01-02,All cities,All groups,0,0
+Week 3,01-02,All cities,free_delivery,0,0
+Week 3,01-02,All cities,control,0,0
+Week 3,01-02,Bengaluru,All groups,0,0
+Week 3,01-02,Bengaluru,free_delivery,0,0
+Week 3,01-02,Bengaluru,control,0,0
+Week 3,01-02,Gurugram,All groups,0,0
+Week 3,01-02,Gurugram,free_delivery,0,0
+Week 3,01-02,Gurugram,control,0,0
+Week 3,01-02,Hyderabad,All groups,0,0
+Week 3,01-02,Hyderabad,free_delivery,0,0
+Week 3,01-02,Hyderabad,control,0,0
+Week 3,01-02,Mumbai,All groups,0,0
+Week 3,01-02,Mumbai,free_delivery,0,0
+Week 3,01-02,Mumbai,control,0,0
+Week 3,02-03,All cities,All groups,0,0
+Week 3,02-03,All cities,free_delivery,0,0
+Week 3,02-03,All cities,control,0,0
+Week 3,02-03,Bengaluru,All groups,0,0
+Week 3,02-03,Bengaluru,free_delivery,0,0
+Week 3,02-03,Bengaluru,control,0,0
+Week 3,02-03,Gurugram,All groups,0,0
+Week 3,02-03,Gurugram,free_delivery,0,0
+Week 3,02-03,Gurugram,control,0,0
+Week 3,02-03,Hyderabad,All groups,0,0
+Week 3,02-03,Hyderabad,free_delivery,0,0
+Week 3,02-03,Hyderabad,control,0,0
+Week 3,02-03,Mumbai,All groups,0,0
+Week 3,02-03,Mumbai,free_delivery,0,0
+Week 3,02-03,Mumbai,control,0,0
+Week 3,03-04,All cities,All groups,0,0
+Week 3,03-04,All cities,free_delivery,0,0
+Week 3,03-04,All cities,control,0,0
+Week 3,03-04,Bengaluru,All groups,0,0
+Week 3,03-04,Bengaluru,free_delivery,0,0
+Week 3,03-04,Bengaluru,control,0,0
+Week 3,03-04,Gurugram,All groups,0,0
+Week 3,03-04,Gurugram,free_delivery,0,0
+Week 3,03-04,Gurugram,control,0,0
+Week 3,03-04,Hyderabad,All groups,0,0
+Week 3,03-04,Hyderabad,free_delivery,0,0
+Week 3,03-04,Hyderabad,control,0,0
+Week 3,03-04,Mumbai,All groups,0,0
+Week 3,03-04,Mumbai,free_delivery,0,0
+Week 3,03-04,Mumbai,control,0,0
+Week 3,Morning 06-12,All cities,All groups,3555,217
+Week 3,Morning 06-12,All cities,free_delivery,1749,114
+Week 3,Morning 06-12,All cities,control,1806,103
+Week 3,Morning 06-12,Bengaluru,All groups,1218,71
+Week 3,Morning 06-12,Bengaluru,free_delivery,592,35
+Week 3,Morning 06-12,Bengaluru,control,626,36
+Week 3,Morning 06-12,Gurugram,All groups,640,40
+Week 3,Morning 06-12,Gurugram,free_delivery,314,25
+Week 3,Morning 06-12,Gurugram,control,326,15
+Week 3,Morning 06-12,Hyderabad,All groups,648,39
+Week 3,Morning 06-12,Hyderabad,free_delivery,307,22
+Week 3,Morning 06-12,Hyderabad,control,341,17
+Week 3,Morning 06-12,Mumbai,All groups,1049,67
+Week 3,Morning 06-12,Mumbai,free_delivery,536,32
+Week 3,Morning 06-12,Mumbai,control,513,35
+Week 3,Afternoon 12-18,All cities,All groups,5583,529
+Week 3,Afternoon 12-18,All cities,free_delivery,2877,275
+Week 3,Afternoon 12-18,All cities,control,2706,254
+Week 3,Afternoon 12-18,Bengaluru,All groups,1866,187
+Week 3,Afternoon 12-18,Bengaluru,free_delivery,965,100
+Week 3,Afternoon 12-18,Bengaluru,control,901,87
+Week 3,Afternoon 12-18,Gurugram,All groups,976,79
+Week 3,Afternoon 12-18,Gurugram,free_delivery,517,39
+Week 3,Afternoon 12-18,Gurugram,control,459,40
+Week 3,Afternoon 12-18,Hyderabad,All groups,1022,90
+Week 3,Afternoon 12-18,Hyderabad,free_delivery,493,47
+Week 3,Afternoon 12-18,Hyderabad,control,529,43
+Week 3,Afternoon 12-18,Mumbai,All groups,1719,173
+Week 3,Afternoon 12-18,Mumbai,free_delivery,902,89
+Week 3,Afternoon 12-18,Mumbai,control,817,84
+Week 3,Evening 18-24,All cities,All groups,6959,877
+Week 3,Evening 18-24,All cities,free_delivery,3499,436
+Week 3,Evening 18-24,All cities,control,3460,441
+Week 3,Evening 18-24,Bengaluru,All groups,2362,304
+Week 3,Evening 18-24,Bengaluru,free_delivery,1193,149
+Week 3,Evening 18-24,Bengaluru,control,1169,155
+Week 3,Evening 18-24,Gurugram,All groups,1288,166
+Week 3,Evening 18-24,Gurugram,free_delivery,654,85
+Week 3,Evening 18-24,Gurugram,control,634,81
+Week 3,Evening 18-24,Hyderabad,All groups,1214,169
+Week 3,Evening 18-24,Hyderabad,free_delivery,610,87
+Week 3,Evening 18-24,Hyderabad,control,604,82
+Week 3,Evening 18-24,Mumbai,All groups,2095,238
+Week 3,Evening 18-24,Mumbai,free_delivery,1042,115
+Week 3,Evening 18-24,Mumbai,control,1053,123
+Week 4,All hours,All cities,All groups,13495,3496
+Week 4,All hours,All cities,free_delivery,6746,1758
+Week 4,All hours,All cities,control,6749,1738
+Week 4,All hours,Bengaluru,All groups,4663,1152
+Week 4,All hours,Bengaluru,free_delivery,2324,593
+Week 4,All hours,Bengaluru,control,2339,559
+Week 4,All hours,Gurugram,All groups,2399,607
+Week 4,All hours,Gurugram,free_delivery,1200,288
+Week 4,All hours,Gurugram,control,1199,319
+Week 4,All hours,Hyderabad,All groups,2383,640
+Week 4,All hours,Hyderabad,free_delivery,1182,317
+Week 4,All hours,Hyderabad,control,1201,323
+Week 4,All hours,Mumbai,All groups,4050,1097
+Week 4,All hours,Mumbai,free_delivery,2040,560
+Week 4,All hours,Mumbai,control,2010,537
+Week 4,Night 00-04,All cities,All groups,0,0
+Week 4,Night 00-04,All cities,free_delivery,0,0
+Week 4,Night 00-04,All cities,control,0,0
+Week 4,Night 00-04,Bengaluru,All groups,0,0
+Week 4,Night 00-04,Bengaluru,free_delivery,0,0
+Week 4,Night 00-04,Bengaluru,control,0,0
+Week 4,Night 00-04,Gurugram,All groups,0,0
+Week 4,Night 00-04,Gurugram,free_delivery,0,0
+Week 4,Night 00-04,Gurugram,control,0,0
+Week 4,Night 00-04,Hyderabad,All groups,0,0
+Week 4,Night 00-04,Hyderabad,free_delivery,0,0
+Week 4,Night 00-04,Hyderabad,control,0,0
+Week 4,Night 00-04,Mumbai,All groups,0,0
+Week 4,Night 00-04,Mumbai,free_delivery,0,0
+Week 4,Night 00-04,Mumbai,control,0,0
+Week 4,Day 06-24,All cities,All groups,13495,3496
+Week 4,Day 06-24,All cities,free_delivery,6746,1758
+Week 4,Day 06-24,All cities,control,6749,1738
+Week 4,Day 06-24,Bengaluru,All groups,4663,1152
+Week 4,Day 06-24,Bengaluru,free_delivery,2324,593
+Week 4,Day 06-24,Bengaluru,control,2339,559
+Week 4,Day 06-24,Gurugram,All groups,2399,607
+Week 4,Day 06-24,Gurugram,free_delivery,1200,288
+Week 4,Day 06-24,Gurugram,control,1199,319
+Week 4,Day 06-24,Hyderabad,All groups,2383,640
+Week 4,Day 06-24,Hyderabad,free_delivery,1182,317
+Week 4,Day 06-24,Hyderabad,control,1201,323
+Week 4,Day 06-24,Mumbai,All groups,4050,1097
+Week 4,Day 06-24,Mumbai,free_delivery,2040,560
+Week 4,Day 06-24,Mumbai,control,2010,537
+Week 4,00-01,All cities,All groups,0,0
+Week 4,00-01,All cities,free_delivery,0,0
+Week 4,00-01,All cities,control,0,0
+Week 4,00-01,Bengaluru,All groups,0,0
+Week 4,00-01,Bengaluru,free_delivery,0,0
+Week 4,00-01,Bengaluru,control,0,0
+Week 4,00-01,Gurugram,All groups,0,0
+Week 4,00-01,Gurugram,free_delivery,0,0
+Week 4,00-01,Gurugram,control,0,0
+Week 4,00-01,Hyderabad,All groups,0,0
+Week 4,00-01,Hyderabad,free_delivery,0,0
+Week 4,00-01,Hyderabad,control,0,0
+Week 4,00-01,Mumbai,All groups,0,0
+Week 4,00-01,Mumbai,free_delivery,0,0
+Week 4,00-01,Mumbai,control,0,0
+Week 4,01-02,All cities,All groups,0,0
+Week 4,01-02,All cities,free_delivery,0,0
+Week 4,01-02,All cities,control,0,0
+Week 4,01-02,Bengaluru,All groups,0,0
+Week 4,01-02,Bengaluru,free_delivery,0,0
+Week 4,01-02,Bengaluru,control,0,0
+Week 4,01-02,Gurugram,All groups,0,0
+Week 4,01-02,Gurugram,free_delivery,0,0
+Week 4,01-02,Gurugram,control,0,0
+Week 4,01-02,Hyderabad,All groups,0,0
+Week 4,01-02,Hyderabad,free_delivery,0,0
+Week 4,01-02,Hyderabad,control,0,0
+Week 4,01-02,Mumbai,All groups,0,0
+Week 4,01-02,Mumbai,free_delivery,0,0
+Week 4,01-02,Mumbai,control,0,0
+Week 4,02-03,All cities,All groups,0,0
+Week 4,02-03,All cities,free_delivery,0,0
+Week 4,02-03,All cities,control,0,0
+Week 4,02-03,Bengaluru,All groups,0,0
+Week 4,02-03,Bengaluru,free_delivery,0,0
+Week 4,02-03,Bengaluru,control,0,0
+Week 4,02-03,Gurugram,All groups,0,0
+Week 4,02-03,Gurugram,free_delivery,0,0
+Week 4,02-03,Gurugram,control,0,0
+Week 4,02-03,Hyderabad,All groups,0,0
+Week 4,02-03,Hyderabad,free_delivery,0,0
+Week 4,02-03,Hyderabad,control,0,0
+Week 4,02-03,Mumbai,All groups,0,0
+Week 4,02-03,Mumbai,free_delivery,0,0
+Week 4,02-03,Mumbai,control,0,0
+Week 4,03-04,All cities,All groups,0,0
+Week 4,03-04,All cities,free_delivery,0,0
+Week 4,03-04,All cities,control,0,0
+Week 4,03-04,Bengaluru,All groups,0,0
+Week 4,03-04,Bengaluru,free_delivery,0,0
+Week 4,03-04,Bengaluru,control,0,0
+Week 4,03-04,Gurugram,All groups,0,0
+Week 4,03-04,Gurugram,free_delivery,0,0
+Week 4,03-04,Gurugram,control,0,0
+Week 4,03-04,Hyderabad,All groups,0,0
+Week 4,03-04,Hyderabad,free_delivery,0,0
+Week 4,03-04,Hyderabad,control,0,0
+Week 4,03-04,Mumbai,All groups,0,0
+Week 4,03-04,Mumbai,free_delivery,0,0
+Week 4,03-04,Mumbai,control,0,0
+Week 4,Morning 06-12,All cities,All groups,3608,237
+Week 4,Morning 06-12,All cities,free_delivery,1814,129
+Week 4,Morning 06-12,All cities,control,1794,108
+Week 4,Morning 06-12,Bengaluru,All groups,1226,73
+Week 4,Morning 06-12,Bengaluru,free_delivery,621,45
+Week 4,Morning 06-12,Bengaluru,control,605,28
+Week 4,Morning 06-12,Gurugram,All groups,612,46
+Week 4,Morning 06-12,Gurugram,free_delivery,305,21
+Week 4,Morning 06-12,Gurugram,control,307,25
+Week 4,Morning 06-12,Hyderabad,All groups,659,36
+Week 4,Morning 06-12,Hyderabad,free_delivery,326,19
+Week 4,Morning 06-12,Hyderabad,control,333,17
+Week 4,Morning 06-12,Mumbai,All groups,1111,82
+Week 4,Morning 06-12,Mumbai,free_delivery,562,44
+Week 4,Morning 06-12,Mumbai,control,549,38
+Week 4,Afternoon 12-18,All cities,All groups,5495,572
+Week 4,Afternoon 12-18,All cities,free_delivery,2790,291
+Week 4,Afternoon 12-18,All cities,control,2705,281
+Week 4,Afternoon 12-18,Bengaluru,All groups,1862,184
+Week 4,Afternoon 12-18,Bengaluru,free_delivery,939,95
+Week 4,Afternoon 12-18,Bengaluru,control,923,89
+Week 4,Afternoon 12-18,Gurugram,All groups,967,105
+Week 4,Afternoon 12-18,Gurugram,free_delivery,480,49
+Week 4,Afternoon 12-18,Gurugram,control,487,56
+Week 4,Afternoon 12-18,Hyderabad,All groups,972,110
+Week 4,Afternoon 12-18,Hyderabad,free_delivery,503,57
+Week 4,Afternoon 12-18,Hyderabad,control,469,53
+Week 4,Afternoon 12-18,Mumbai,All groups,1694,173
+Week 4,Afternoon 12-18,Mumbai,free_delivery,868,90
+Week 4,Afternoon 12-18,Mumbai,control,826,83
+Week 4,Evening 18-24,All cities,All groups,7001,876
+Week 4,Evening 18-24,All cities,free_delivery,3456,436
+Week 4,Evening 18-24,All cities,control,3545,440
+Week 4,Evening 18-24,Bengaluru,All groups,2434,307
+Week 4,Evening 18-24,Bengaluru,free_delivery,1209,166
+Week 4,Evening 18-24,Bengaluru,control,1225,141
+Week 4,Evening 18-24,Gurugram,All groups,1266,148
+Week 4,Evening 18-24,Gurugram,free_delivery,633,60
+Week 4,Evening 18-24,Gurugram,control,633,88
+Week 4,Evening 18-24,Hyderabad,All groups,1232,165
+Week 4,Evening 18-24,Hyderabad,free_delivery,587,84
+Week 4,Evening 18-24,Hyderabad,control,645,81
+Week 4,Evening 18-24,Mumbai,All groups,2069,256
+Week 4,Evening 18-24,Mumbai,free_delivery,1027,126
+Week 4,Evening 18-24,Mumbai,control,1042,130
+Week 5,All hours,All cities,All groups,13461,3475
+Week 5,All hours,All cities,free_delivery,6771,1744
+Week 5,All hours,All cities,control,6690,1731
+Week 5,All hours,Bengaluru,All groups,4568,1139
+Week 5,All hours,Bengaluru,free_delivery,2313,597
+Week 5,All hours,Bengaluru,control,2255,542
+Week 5,All hours,Gurugram,All groups,2452,607
+Week 5,All hours,Gurugram,free_delivery,1219,302
+Week 5,All hours,Gurugram,control,1233,305
+Week 5,All hours,Hyderabad,All groups,2390,645
+Week 5,All hours,Hyderabad,free_delivery,1182,305
+Week 5,All hours,Hyderabad,control,1208,340
+Week 5,All hours,Mumbai,All groups,4051,1084
+Week 5,All hours,Mumbai,free_delivery,2057,540
+Week 5,All hours,Mumbai,control,1994,544
+Week 5,Night 00-04,All cities,All groups,0,0
+Week 5,Night 00-04,All cities,free_delivery,0,0
+Week 5,Night 00-04,All cities,control,0,0
+Week 5,Night 00-04,Bengaluru,All groups,0,0
+Week 5,Night 00-04,Bengaluru,free_delivery,0,0
+Week 5,Night 00-04,Bengaluru,control,0,0
+Week 5,Night 00-04,Gurugram,All groups,0,0
+Week 5,Night 00-04,Gurugram,free_delivery,0,0
+Week 5,Night 00-04,Gurugram,control,0,0
+Week 5,Night 00-04,Hyderabad,All groups,0,0
+Week 5,Night 00-04,Hyderabad,free_delivery,0,0
+Week 5,Night 00-04,Hyderabad,control,0,0
+Week 5,Night 00-04,Mumbai,All groups,0,0
+Week 5,Night 00-04,Mumbai,free_delivery,0,0
+Week 5,Night 00-04,Mumbai,control,0,0
+Week 5,Day 06-24,All cities,All groups,13461,3475
+Week 5,Day 06-24,All cities,free_delivery,6771,1744
+Week 5,Day 06-24,All cities,control,6690,1731
+Week 5,Day 06-24,Bengaluru,All groups,4568,1139
+Week 5,Day 06-24,Bengaluru,free_delivery,2313,597
+Week 5,Day 06-24,Bengaluru,control,2255,542
+Week 5,Day 06-24,Gurugram,All groups,2452,607
+Week 5,Day 06-24,Gurugram,free_delivery,1219,302
+Week 5,Day 06-24,Gurugram,control,1233,305
+Week 5,Day 06-24,Hyderabad,All groups,2390,645
+Week 5,Day 06-24,Hyderabad,free_delivery,1182,305
+Week 5,Day 06-24,Hyderabad,control,1208,340
+Week 5,Day 06-24,Mumbai,All groups,4051,1084
+Week 5,Day 06-24,Mumbai,free_delivery,2057,540
+Week 5,Day 06-24,Mumbai,control,1994,544
+Week 5,00-01,All cities,All groups,0,0
+Week 5,00-01,All cities,free_delivery,0,0
+Week 5,00-01,All cities,control,0,0
+Week 5,00-01,Bengaluru,All groups,0,0
+Week 5,00-01,Bengaluru,free_delivery,0,0
+Week 5,00-01,Bengaluru,control,0,0
+Week 5,00-01,Gurugram,All groups,0,0
+Week 5,00-01,Gurugram,free_delivery,0,0
+Week 5,00-01,Gurugram,control,0,0
+Week 5,00-01,Hyderabad,All groups,0,0
+Week 5,00-01,Hyderabad,free_delivery,0,0
+Week 5,00-01,Hyderabad,control,0,0
+Week 5,00-01,Mumbai,All groups,0,0
+Week 5,00-01,Mumbai,free_delivery,0,0
+Week 5,00-01,Mumbai,control,0,0
+Week 5,01-02,All cities,All groups,0,0
+Week 5,01-02,All cities,free_delivery,0,0
+Week 5,01-02,All cities,control,0,0
+Week 5,01-02,Bengaluru,All groups,0,0
+Week 5,01-02,Bengaluru,free_delivery,0,0
+Week 5,01-02,Bengaluru,control,0,0
+Week 5,01-02,Gurugram,All groups,0,0
+Week 5,01-02,Gurugram,free_delivery,0,0
+Week 5,01-02,Gurugram,control,0,0
+Week 5,01-02,Hyderabad,All groups,0,0
+Week 5,01-02,Hyderabad,free_delivery,0,0
+Week 5,01-02,Hyderabad,control,0,0
+Week 5,01-02,Mumbai,All groups,0,0
+Week 5,01-02,Mumbai,free_delivery,0,0
+Week 5,01-02,Mumbai,control,0,0
+Week 5,02-03,All cities,All groups,0,0
+Week 5,02-03,All cities,free_delivery,0,0
+Week 5,02-03,All cities,control,0,0
+Week 5,02-03,Bengaluru,All groups,0,0
+Week 5,02-03,Bengaluru,free_delivery,0,0
+Week 5,02-03,Bengaluru,control,0,0
+Week 5,02-03,Gurugram,All groups,0,0
+Week 5,02-03,Gurugram,free_delivery,0,0
+Week 5,02-03,Gurugram,control,0,0
+Week 5,02-03,Hyderabad,All groups,0,0
+Week 5,02-03,Hyderabad,free_delivery,0,0
+Week 5,02-03,Hyderabad,control,0,0
+Week 5,02-03,Mumbai,All groups,0,0
+Week 5,02-03,Mumbai,free_delivery,0,0
+Week 5,02-03,Mumbai,control,0,0
+Week 5,03-04,All cities,All groups,0,0
+Week 5,03-04,All cities,free_delivery,0,0
+Week 5,03-04,All cities,control,0,0
+Week 5,03-04,Bengaluru,All groups,0,0
+Week 5,03-04,Bengaluru,free_delivery,0,0
+Week 5,03-04,Bengaluru,control,0,0
+Week 5,03-04,Gurugram,All groups,0,0
+Week 5,03-04,Gurugram,free_delivery,0,0
+Week 5,03-04,Gurugram,control,0,0
+Week 5,03-04,Hyderabad,All groups,0,0
+Week 5,03-04,Hyderabad,free_delivery,0,0
+Week 5,03-04,Hyderabad,control,0,0
+Week 5,03-04,Mumbai,All groups,0,0
+Week 5,03-04,Mumbai,free_delivery,0,0
+Week 5,03-04,Mumbai,control,0,0
+Week 5,Morning 06-12,All cities,All groups,3559,241
+Week 5,Morning 06-12,All cities,free_delivery,1813,113
+Week 5,Morning 06-12,All cities,control,1746,128
+Week 5,Morning 06-12,Bengaluru,All groups,1175,84
+Week 5,Morning 06-12,Bengaluru,free_delivery,612,47
+Week 5,Morning 06-12,Bengaluru,control,563,37
+Week 5,Morning 06-12,Gurugram,All groups,682,41
+Week 5,Morning 06-12,Gurugram,free_delivery,356,18
+Week 5,Morning 06-12,Gurugram,control,326,23
+Week 5,Morning 06-12,Hyderabad,All groups,640,47
+Week 5,Morning 06-12,Hyderabad,free_delivery,308,17
+Week 5,Morning 06-12,Hyderabad,control,332,30
+Week 5,Morning 06-12,Mumbai,All groups,1062,69
+Week 5,Morning 06-12,Mumbai,free_delivery,537,31
+Week 5,Morning 06-12,Mumbai,control,525,38
+Week 5,Afternoon 12-18,All cities,All groups,5497,569
+Week 5,Afternoon 12-18,All cities,free_delivery,2812,291
+Week 5,Afternoon 12-18,All cities,control,2685,278
+Week 5,Afternoon 12-18,Bengaluru,All groups,1830,170
+Week 5,Afternoon 12-18,Bengaluru,free_delivery,957,90
+Week 5,Afternoon 12-18,Bengaluru,control,873,80
+Week 5,Afternoon 12-18,Gurugram,All groups,993,100
+Week 5,Afternoon 12-18,Gurugram,free_delivery,477,42
+Week 5,Afternoon 12-18,Gurugram,control,516,58
+Week 5,Afternoon 12-18,Hyderabad,All groups,995,115
+Week 5,Afternoon 12-18,Hyderabad,free_delivery,503,57
+Week 5,Afternoon 12-18,Hyderabad,control,492,58
+Week 5,Afternoon 12-18,Mumbai,All groups,1679,184
+Week 5,Afternoon 12-18,Mumbai,free_delivery,875,102
+Week 5,Afternoon 12-18,Mumbai,control,804,82
+Week 5,Evening 18-24,All cities,All groups,6959,919
+Week 5,Evening 18-24,All cities,free_delivery,3473,450
+Week 5,Evening 18-24,All cities,control,3486,469
+Week 5,Evening 18-24,Bengaluru,All groups,2379,319
+Week 5,Evening 18-24,Bengaluru,free_delivery,1200,155
+Week 5,Evening 18-24,Bengaluru,control,1179,164
+Week 5,Evening 18-24,Gurugram,All groups,1229,157
+Week 5,Evening 18-24,Gurugram,free_delivery,609,88
+Week 5,Evening 18-24,Gurugram,control,620,69
+Week 5,Evening 18-24,Hyderabad,All groups,1219,170
+Week 5,Evening 18-24,Hyderabad,free_delivery,593,78
+Week 5,Evening 18-24,Hyderabad,control,626,92
+Week 5,Evening 18-24,Mumbai,All groups,2132,273
+Week 5,Evening 18-24,Mumbai,free_delivery,1071,129
+Week 5,Evening 18-24,Mumbai,control,1061,144
+Week 6,All hours,All cities,All groups,13362,3387
+Week 6,All hours,All cities,free_delivery,6671,1665
+Week 6,All hours,All cities,control,6691,1722
+Week 6,All hours,Bengaluru,All groups,4470,1120
+Week 6,All hours,Bengaluru,free_delivery,2277,560
+Week 6,All hours,Bengaluru,control,2193,560
+Week 6,All hours,Gurugram,All groups,2369,635
+Week 6,All hours,Gurugram,free_delivery,1152,305
+Week 6,All hours,Gurugram,control,1217,330
+Week 6,All hours,Hyderabad,All groups,2377,550
+Week 6,All hours,Hyderabad,free_delivery,1159,281
+Week 6,All hours,Hyderabad,control,1218,269
+Week 6,All hours,Mumbai,All groups,4146,1082
+Week 6,All hours,Mumbai,free_delivery,2083,519
+Week 6,All hours,Mumbai,control,2063,563
+Week 6,Night 00-04,All cities,All groups,0,0
+Week 6,Night 00-04,All cities,free_delivery,0,0
+Week 6,Night 00-04,All cities,control,0,0
+Week 6,Night 00-04,Bengaluru,All groups,0,0
+Week 6,Night 00-04,Bengaluru,free_delivery,0,0
+Week 6,Night 00-04,Bengaluru,control,0,0
+Week 6,Night 00-04,Gurugram,All groups,0,0
+Week 6,Night 00-04,Gurugram,free_delivery,0,0
+Week 6,Night 00-04,Gurugram,control,0,0
+Week 6,Night 00-04,Hyderabad,All groups,0,0
+Week 6,Night 00-04,Hyderabad,free_delivery,0,0
+Week 6,Night 00-04,Hyderabad,control,0,0
+Week 6,Night 00-04,Mumbai,All groups,0,0
+Week 6,Night 00-04,Mumbai,free_delivery,0,0
+Week 6,Night 00-04,Mumbai,control,0,0
+Week 6,Day 06-24,All cities,All groups,13362,3387
+Week 6,Day 06-24,All cities,free_delivery,6671,1665
+Week 6,Day 06-24,All cities,control,6691,1722
+Week 6,Day 06-24,Bengaluru,All groups,4470,1120
+Week 6,Day 06-24,Bengaluru,free_delivery,2277,560
+Week 6,Day 06-24,Bengaluru,control,2193,560
+Week 6,Day 06-24,Gurugram,All groups,2369,635
+Week 6,Day 06-24,Gurugram,free_delivery,1152,305
+Week 6,Day 06-24,Gurugram,control,1217,330
+Week 6,Day 06-24,Hyderabad,All groups,2377,550
+Week 6,Day 06-24,Hyderabad,free_delivery,1159,281
+Week 6,Day 06-24,Hyderabad,control,1218,269
+Week 6,Day 06-24,Mumbai,All groups,4146,1082
+Week 6,Day 06-24,Mumbai,free_delivery,2083,519
+Week 6,Day 06-24,Mumbai,control,2063,563
+Week 6,00-01,All cities,All groups,0,0
+Week 6,00-01,All cities,free_delivery,0,0
+Week 6,00-01,All cities,control,0,0
+Week 6,00-01,Bengaluru,All groups,0,0
+Week 6,00-01,Bengaluru,free_delivery,0,0
+Week 6,00-01,Bengaluru,control,0,0
+Week 6,00-01,Gurugram,All groups,0,0
+Week 6,00-01,Gurugram,free_delivery,0,0
+Week 6,00-01,Gurugram,control,0,0
+Week 6,00-01,Hyderabad,All groups,0,0
+Week 6,00-01,Hyderabad,free_delivery,0,0
+Week 6,00-01,Hyderabad,control,0,0
+Week 6,00-01,Mumbai,All groups,0,0
+Week 6,00-01,Mumbai,free_delivery,0,0
+Week 6,00-01,Mumbai,control,0,0
+Week 6,01-02,All cities,All groups,0,0
+Week 6,01-02,All cities,free_delivery,0,0
+Week 6,01-02,All cities,control,0,0
+Week 6,01-02,Bengaluru,All groups,0,0
+Week 6,01-02,Bengaluru,free_delivery,0,0
+Week 6,01-02,Bengaluru,control,0,0
+Week 6,01-02,Gurugram,All groups,0,0
+Week 6,01-02,Gurugram,free_delivery,0,0
+Week 6,01-02,Gurugram,control,0,0
+Week 6,01-02,Hyderabad,All groups,0,0
+Week 6,01-02,Hyderabad,free_delivery,0,0
+Week 6,01-02,Hyderabad,control,0,0
+Week 6,01-02,Mumbai,All groups,0,0
+Week 6,01-02,Mumbai,free_delivery,0,0
+Week 6,01-02,Mumbai,control,0,0
+Week 6,02-03,All cities,All groups,0,0
+Week 6,02-03,All cities,free_delivery,0,0
+Week 6,02-03,All cities,control,0,0
+Week 6,02-03,Bengaluru,All groups,0,0
+Week 6,02-03,Bengaluru,free_delivery,0,0
+Week 6,02-03,Bengaluru,control,0,0
+Week 6,02-03,Gurugram,All groups,0,0
+Week 6,02-03,Gurugram,free_delivery,0,0
+Week 6,02-03,Gurugram,control,0,0
+Week 6,02-03,Hyderabad,All groups,0,0
+Week 6,02-03,Hyderabad,free_delivery,0,0
+Week 6,02-03,Hyderabad,control,0,0
+Week 6,02-03,Mumbai,All groups,0,0
+Week 6,02-03,Mumbai,free_delivery,0,0
+Week 6,02-03,Mumbai,control,0,0
+Week 6,03-04,All cities,All groups,0,0
+Week 6,03-04,All cities,free_delivery,0,0
+Week 6,03-04,All cities,control,0,0
+Week 6,03-04,Bengaluru,All groups,0,0
+Week 6,03-04,Bengaluru,free_delivery,0,0
+Week 6,03-04,Bengaluru,control,0,0
+Week 6,03-04,Gurugram,All groups,0,0
+Week 6,03-04,Gurugram,free_delivery,0,0
+Week 6,03-04,Gurugram,control,0,0
+Week 6,03-04,Hyderabad,All groups,0,0
+Week 6,03-04,Hyderabad,free_delivery,0,0
+Week 6,03-04,Hyderabad,control,0,0
+Week 6,03-04,Mumbai,All groups,0,0
+Week 6,03-04,Mumbai,free_delivery,0,0
+Week 6,03-04,Mumbai,control,0,0
+Week 6,Morning 06-12,All cities,All groups,3525,238
+Week 6,Morning 06-12,All cities,free_delivery,1724,119
+Week 6,Morning 06-12,All cities,control,1801,119
+Week 6,Morning 06-12,Bengaluru,All groups,1154,81
+Week 6,Morning 06-12,Bengaluru,free_delivery,566,38
+Week 6,Morning 06-12,Bengaluru,control,588,43
+Week 6,Morning 06-12,Gurugram,All groups,595,48
+Week 6,Morning 06-12,Gurugram,free_delivery,283,26
+Week 6,Morning 06-12,Gurugram,control,312,22
+Week 6,Morning 06-12,Hyderabad,All groups,636,35
+Week 6,Morning 06-12,Hyderabad,free_delivery,308,16
+Week 6,Morning 06-12,Hyderabad,control,328,19
+Week 6,Morning 06-12,Mumbai,All groups,1140,74
+Week 6,Morning 06-12,Mumbai,free_delivery,567,39
+Week 6,Morning 06-12,Mumbai,control,573,35
+Week 6,Afternoon 12-18,All cities,All groups,5467,590
+Week 6,Afternoon 12-18,All cities,free_delivery,2743,294
+Week 6,Afternoon 12-18,All cities,control,2724,296
+Week 6,Afternoon 12-18,Bengaluru,All groups,1875,205
+Week 6,Afternoon 12-18,Bengaluru,free_delivery,971,103
+Week 6,Afternoon 12-18,Bengaluru,control,904,102
+Week 6,Afternoon 12-18,Gurugram,All groups,964,113
+Week 6,Afternoon 12-18,Gurugram,free_delivery,479,52
+Week 6,Afternoon 12-18,Gurugram,control,485,61
+Week 6,Afternoon 12-18,Hyderabad,All groups,952,99
+Week 6,Afternoon 12-18,Hyderabad,free_delivery,452,55
+Week 6,Afternoon 12-18,Hyderabad,control,500,44
+Week 6,Afternoon 12-18,Mumbai,All groups,1676,173
+Week 6,Afternoon 12-18,Mumbai,free_delivery,841,84
+Week 6,Afternoon 12-18,Mumbai,control,835,89
+Week 6,Evening 18-24,All cities,All groups,6886,901
+Week 6,Evening 18-24,All cities,free_delivery,3423,449
+Week 6,Evening 18-24,All cities,control,3463,452
+Week 6,Evening 18-24,Bengaluru,All groups,2270,276
+Week 6,Evening 18-24,Bengaluru,free_delivery,1147,143
+Week 6,Evening 18-24,Bengaluru,control,1123,133
+Week 6,Evening 18-24,Gurugram,All groups,1282,173
+Week 6,Evening 18-24,Gurugram,free_delivery,616,81
+Week 6,Evening 18-24,Gurugram,control,666,92
+Week 6,Evening 18-24,Hyderabad,All groups,1212,146
+Week 6,Evening 18-24,Hyderabad,free_delivery,608,78
+Week 6,Evening 18-24,Hyderabad,control,604,68
+Week 6,Evening 18-24,Mumbai,All groups,2122,306
+Week 6,Evening 18-24,Mumbai,free_delivery,1052,147
+Week 6,Evening 18-24,Mumbai,control,1070,159
+Week 7,All hours,All cities,All groups,13366,3350
+Week 7,All hours,All cities,free_delivery,6709,1684
+Week 7,All hours,All cities,control,6657,1666
+Week 7,All hours,Bengaluru,All groups,4512,1053
+Week 7,All hours,Bengaluru,free_delivery,2305,540
+Week 7,All hours,Bengaluru,control,2207,513
+Week 7,All hours,Gurugram,All groups,2408,648
+Week 7,All hours,Gurugram,free_delivery,1183,316
+Week 7,All hours,Gurugram,control,1225,332
+Week 7,All hours,Hyderabad,All groups,2380,599
+Week 7,All hours,Hyderabad,free_delivery,1166,287
+Week 7,All hours,Hyderabad,control,1214,312
+Week 7,All hours,Mumbai,All groups,4066,1050
+Week 7,All hours,Mumbai,free_delivery,2055,541
+Week 7,All hours,Mumbai,control,2011,509
+Week 7,Night 00-04,All cities,All groups,0,0
+Week 7,Night 00-04,All cities,free_delivery,0,0
+Week 7,Night 00-04,All cities,control,0,0
+Week 7,Night 00-04,Bengaluru,All groups,0,0
+Week 7,Night 00-04,Bengaluru,free_delivery,0,0
+Week 7,Night 00-04,Bengaluru,control,0,0
+Week 7,Night 00-04,Gurugram,All groups,0,0
+Week 7,Night 00-04,Gurugram,free_delivery,0,0
+Week 7,Night 00-04,Gurugram,control,0,0
+Week 7,Night 00-04,Hyderabad,All groups,0,0
+Week 7,Night 00-04,Hyderabad,free_delivery,0,0
+Week 7,Night 00-04,Hyderabad,control,0,0
+Week 7,Night 00-04,Mumbai,All groups,0,0
+Week 7,Night 00-04,Mumbai,free_delivery,0,0
+Week 7,Night 00-04,Mumbai,control,0,0
+Week 7,Day 06-24,All cities,All groups,13366,3350
+Week 7,Day 06-24,All cities,free_delivery,6709,1684
+Week 7,Day 06-24,All cities,control,6657,1666
+Week 7,Day 06-24,Bengaluru,All groups,4512,1053
+Week 7,Day 06-24,Bengaluru,free_delivery,2305,540
+Week 7,Day 06-24,Bengaluru,control,2207,513
+Week 7,Day 06-24,Gurugram,All groups,2408,648
+Week 7,Day 06-24,Gurugram,free_delivery,1183,316
+Week 7,Day 06-24,Gurugram,control,1225,332
+Week 7,Day 06-24,Hyderabad,All groups,2380,599
+Week 7,Day 06-24,Hyderabad,free_delivery,1166,287
+Week 7,Day 06-24,Hyderabad,control,1214,312
+Week 7,Day 06-24,Mumbai,All groups,4066,1050
+Week 7,Day 06-24,Mumbai,free_delivery,2055,541
+Week 7,Day 06-24,Mumbai,control,2011,509
+Week 7,00-01,All cities,All groups,0,0
+Week 7,00-01,All cities,free_delivery,0,0
+Week 7,00-01,All cities,control,0,0
+Week 7,00-01,Bengaluru,All groups,0,0
+Week 7,00-01,Bengaluru,free_delivery,0,0
+Week 7,00-01,Bengaluru,control,0,0
+Week 7,00-01,Gurugram,All groups,0,0
+Week 7,00-01,Gurugram,free_delivery,0,0
+Week 7,00-01,Gurugram,control,0,0
+Week 7,00-01,Hyderabad,All groups,0,0
+Week 7,00-01,Hyderabad,free_delivery,0,0
+Week 7,00-01,Hyderabad,control,0,0
+Week 7,00-01,Mumbai,All groups,0,0
+Week 7,00-01,Mumbai,free_delivery,0,0
+Week 7,00-01,Mumbai,control,0,0
+Week 7,01-02,All cities,All groups,0,0
+Week 7,01-02,All cities,free_delivery,0,0
+Week 7,01-02,All cities,control,0,0
+Week 7,01-02,Bengaluru,All groups,0,0
+Week 7,01-02,Bengaluru,free_delivery,0,0
+Week 7,01-02,Bengaluru,control,0,0
+Week 7,01-02,Gurugram,All groups,0,0
+Week 7,01-02,Gurugram,free_delivery,0,0
+Week 7,01-02,Gurugram,control,0,0
+Week 7,01-02,Hyderabad,All groups,0,0
+Week 7,01-02,Hyderabad,free_delivery,0,0
+Week 7,01-02,Hyderabad,control,0,0
+Week 7,01-02,Mumbai,All groups,0,0
+Week 7,01-02,Mumbai,free_delivery,0,0
+Week 7,01-02,Mumbai,control,0,0
+Week 7,02-03,All cities,All groups,0,0
+Week 7,02-03,All cities,free_delivery,0,0
+Week 7,02-03,All cities,control,0,0
+Week 7,02-03,Bengaluru,All groups,0,0
+Week 7,02-03,Bengaluru,free_delivery,0,0
+Week 7,02-03,Bengaluru,control,0,0
+Week 7,02-03,Gurugram,All groups,0,0
+Week 7,02-03,Gurugram,free_delivery,0,0
+Week 7,02-03,Gurugram,control,0,0
+Week 7,02-03,Hyderabad,All groups,0,0
+Week 7,02-03,Hyderabad,free_delivery,0,0
+Week 7,02-03,Hyderabad,control,0,0
+Week 7,02-03,Mumbai,All groups,0,0
+Week 7,02-03,Mumbai,free_delivery,0,0
+Week 7,02-03,Mumbai,control,0,0
+Week 7,03-04,All cities,All groups,0,0
+Week 7,03-04,All cities,free_delivery,0,0
+Week 7,03-04,All cities,control,0,0
+Week 7,03-04,Bengaluru,All groups,0,0
+Week 7,03-04,Bengaluru,free_delivery,0,0
+Week 7,03-04,Bengaluru,control,0,0
+Week 7,03-04,Gurugram,All groups,0,0
+Week 7,03-04,Gurugram,free_delivery,0,0
+Week 7,03-04,Gurugram,control,0,0
+Week 7,03-04,Hyderabad,All groups,0,0
+Week 7,03-04,Hyderabad,free_delivery,0,0
+Week 7,03-04,Hyderabad,control,0,0
+Week 7,03-04,Mumbai,All groups,0,0
+Week 7,03-04,Mumbai,free_delivery,0,0
+Week 7,03-04,Mumbai,control,0,0
+Week 7,Morning 06-12,All cities,All groups,3522,199
+Week 7,Morning 06-12,All cities,free_delivery,1781,109
+Week 7,Morning 06-12,All cities,control,1741,90
+Week 7,Morning 06-12,Bengaluru,All groups,1181,63
+Week 7,Morning 06-12,Bengaluru,free_delivery,622,37
+Week 7,Morning 06-12,Bengaluru,control,559,26
+Week 7,Morning 06-12,Gurugram,All groups,638,37
+Week 7,Morning 06-12,Gurugram,free_delivery,310,21
+Week 7,Morning 06-12,Gurugram,control,328,16
+Week 7,Morning 06-12,Hyderabad,All groups,622,37
+Week 7,Morning 06-12,Hyderabad,free_delivery,302,16
+Week 7,Morning 06-12,Hyderabad,control,320,21
+Week 7,Morning 06-12,Mumbai,All groups,1081,62
+Week 7,Morning 06-12,Mumbai,free_delivery,547,35
+Week 7,Morning 06-12,Mumbai,control,534,27
+Week 7,Afternoon 12-18,All cities,All groups,5536,564
+Week 7,Afternoon 12-18,All cities,free_delivery,2710,300
+Week 7,Afternoon 12-18,All cities,control,2826,264
+Week 7,Afternoon 12-18,Bengaluru,All groups,1849,179
+Week 7,Afternoon 12-18,Bengaluru,free_delivery,913,91
+Week 7,Afternoon 12-18,Bengaluru,control,936,88
+Week 7,Afternoon 12-18,Gurugram,All groups,1028,122
+Week 7,Afternoon 12-18,Gurugram,free_delivery,498,58
+Week 7,Afternoon 12-18,Gurugram,control,530,64
+Week 7,Afternoon 12-18,Hyderabad,All groups,961,82
+Week 7,Afternoon 12-18,Hyderabad,free_delivery,465,44
+Week 7,Afternoon 12-18,Hyderabad,control,496,38
+Week 7,Afternoon 12-18,Mumbai,All groups,1698,181
+Week 7,Afternoon 12-18,Mumbai,free_delivery,834,107
+Week 7,Afternoon 12-18,Mumbai,control,864,74
+Week 7,Evening 18-24,All cities,All groups,6870,840
+Week 7,Evening 18-24,All cities,free_delivery,3471,422
+Week 7,Evening 18-24,All cities,control,3399,418
+Week 7,Evening 18-24,Bengaluru,All groups,2303,258
+Week 7,Evening 18-24,Bengaluru,free_delivery,1178,135
+Week 7,Evening 18-24,Bengaluru,control,1125,123
+Week 7,Evening 18-24,Gurugram,All groups,1217,158
+Week 7,Evening 18-24,Gurugram,free_delivery,602,81
+Week 7,Evening 18-24,Gurugram,control,615,77
+Week 7,Evening 18-24,Hyderabad,All groups,1247,152
+Week 7,Evening 18-24,Hyderabad,free_delivery,602,72
+Week 7,Evening 18-24,Hyderabad,control,645,80
+Week 7,Evening 18-24,Mumbai,All groups,2103,272
+Week 7,Evening 18-24,Mumbai,free_delivery,1089,134
+Week 7,Evening 18-24,Mumbai,control,1014,138
+Week 8,All hours,All cities,All groups,13555,3478
+Week 8,All hours,All cities,free_delivery,6758,1711
+Week 8,All hours,All cities,control,6797,1767
+Week 8,All hours,Bengaluru,All groups,4650,1208
+Week 8,All hours,Bengaluru,free_delivery,2341,583
+Week 8,All hours,Bengaluru,control,2309,625
+Week 8,All hours,Gurugram,All groups,2455,626
+Week 8,All hours,Gurugram,free_delivery,1214,311
+Week 8,All hours,Gurugram,control,1241,315
+Week 8,All hours,Hyderabad,All groups,2372,599
+Week 8,All hours,Hyderabad,free_delivery,1154,287
+Week 8,All hours,Hyderabad,control,1218,312
+Week 8,All hours,Mumbai,All groups,4078,1045
+Week 8,All hours,Mumbai,free_delivery,2049,530
+Week 8,All hours,Mumbai,control,2029,515
+Week 8,Night 00-04,All cities,All groups,0,0
+Week 8,Night 00-04,All cities,free_delivery,0,0
+Week 8,Night 00-04,All cities,control,0,0
+Week 8,Night 00-04,Bengaluru,All groups,0,0
+Week 8,Night 00-04,Bengaluru,free_delivery,0,0
+Week 8,Night 00-04,Bengaluru,control,0,0
+Week 8,Night 00-04,Gurugram,All groups,0,0
+Week 8,Night 00-04,Gurugram,free_delivery,0,0
+Week 8,Night 00-04,Gurugram,control,0,0
+Week 8,Night 00-04,Hyderabad,All groups,0,0
+Week 8,Night 00-04,Hyderabad,free_delivery,0,0
+Week 8,Night 00-04,Hyderabad,control,0,0
+Week 8,Night 00-04,Mumbai,All groups,0,0
+Week 8,Night 00-04,Mumbai,free_delivery,0,0
+Week 8,Night 00-04,Mumbai,control,0,0
+Week 8,Day 06-24,All cities,All groups,13555,3478
+Week 8,Day 06-24,All cities,free_delivery,6758,1711
+Week 8,Day 06-24,All cities,control,6797,1767
+Week 8,Day 06-24,Bengaluru,All groups,4650,1208
+Week 8,Day 06-24,Bengaluru,free_delivery,2341,583
+Week 8,Day 06-24,Bengaluru,control,2309,625
+Week 8,Day 06-24,Gurugram,All groups,2455,626
+Week 8,Day 06-24,Gurugram,free_delivery,1214,311
+Week 8,Day 06-24,Gurugram,control,1241,315
+Week 8,Day 06-24,Hyderabad,All groups,2372,599
+Week 8,Day 06-24,Hyderabad,free_delivery,1154,287
+Week 8,Day 06-24,Hyderabad,control,1218,312
+Week 8,Day 06-24,Mumbai,All groups,4078,1045
+Week 8,Day 06-24,Mumbai,free_delivery,2049,530
+Week 8,Day 06-24,Mumbai,control,2029,515
+Week 8,00-01,All cities,All groups,0,0
+Week 8,00-01,All cities,free_delivery,0,0
+Week 8,00-01,All cities,control,0,0
+Week 8,00-01,Bengaluru,All groups,0,0
+Week 8,00-01,Bengaluru,free_delivery,0,0
+Week 8,00-01,Bengaluru,control,0,0
+Week 8,00-01,Gurugram,All groups,0,0
+Week 8,00-01,Gurugram,free_delivery,0,0
+Week 8,00-01,Gurugram,control,0,0
+Week 8,00-01,Hyderabad,All groups,0,0
+Week 8,00-01,Hyderabad,free_delivery,0,0
+Week 8,00-01,Hyderabad,control,0,0
+Week 8,00-01,Mumbai,All groups,0,0
+Week 8,00-01,Mumbai,free_delivery,0,0
+Week 8,00-01,Mumbai,control,0,0
+Week 8,01-02,All cities,All groups,0,0
+Week 8,01-02,All cities,free_delivery,0,0
+Week 8,01-02,All cities,control,0,0
+Week 8,01-02,Bengaluru,All groups,0,0
+Week 8,01-02,Bengaluru,free_delivery,0,0
+Week 8,01-02,Bengaluru,control,0,0
+Week 8,01-02,Gurugram,All groups,0,0
+Week 8,01-02,Gurugram,free_delivery,0,0
+Week 8,01-02,Gurugram,control,0,0
+Week 8,01-02,Hyderabad,All groups,0,0
+Week 8,01-02,Hyderabad,free_delivery,0,0
+Week 8,01-02,Hyderabad,control,0,0
+Week 8,01-02,Mumbai,All groups,0,0
+Week 8,01-02,Mumbai,free_delivery,0,0
+Week 8,01-02,Mumbai,control,0,0
+Week 8,02-03,All cities,All groups,0,0
+Week 8,02-03,All cities,free_delivery,0,0
+Week 8,02-03,All cities,control,0,0
+Week 8,02-03,Bengaluru,All groups,0,0
+Week 8,02-03,Bengaluru,free_delivery,0,0
+Week 8,02-03,Bengaluru,control,0,0
+Week 8,02-03,Gurugram,All groups,0,0
+Week 8,02-03,Gurugram,free_delivery,0,0
+Week 8,02-03,Gurugram,control,0,0
+Week 8,02-03,Hyderabad,All groups,0,0
+Week 8,02-03,Hyderabad,free_delivery,0,0
+Week 8,02-03,Hyderabad,control,0,0
+Week 8,02-03,Mumbai,All groups,0,0
+Week 8,02-03,Mumbai,free_delivery,0,0
+Week 8,02-03,Mumbai,control,0,0
+Week 8,03-04,All cities,All groups,0,0
+Week 8,03-04,All cities,free_delivery,0,0
+Week 8,03-04,All cities,control,0,0
+Week 8,03-04,Bengaluru,All groups,0,0
+Week 8,03-04,Bengaluru,free_delivery,0,0
+Week 8,03-04,Bengaluru,control,0,0
+Week 8,03-04,Gurugram,All groups,0,0
+Week 8,03-04,Gurugram,free_delivery,0,0
+Week 8,03-04,Gurugram,control,0,0
+Week 8,03-04,Hyderabad,All groups,0,0
+Week 8,03-04,Hyderabad,free_delivery,0,0
+Week 8,03-04,Hyderabad,control,0,0
+Week 8,03-04,Mumbai,All groups,0,0
+Week 8,03-04,Mumbai,free_delivery,0,0
+Week 8,03-04,Mumbai,control,0,0
+Week 8,Morning 06-12,All cities,All groups,3601,257
+Week 8,Morning 06-12,All cities,free_delivery,1747,133
+Week 8,Morning 06-12,All cities,control,1854,124
+Week 8,Morning 06-12,Bengaluru,All groups,1233,96
+Week 8,Morning 06-12,Bengaluru,free_delivery,598,50
+Week 8,Morning 06-12,Bengaluru,control,635,46
+Week 8,Morning 06-12,Gurugram,All groups,621,30
+Week 8,Morning 06-12,Gurugram,free_delivery,285,15
+Week 8,Morning 06-12,Gurugram,control,336,15
+Week 8,Morning 06-12,Hyderabad,All groups,632,52
+Week 8,Morning 06-12,Hyderabad,free_delivery,303,27
+Week 8,Morning 06-12,Hyderabad,control,329,25
+Week 8,Morning 06-12,Mumbai,All groups,1115,79
+Week 8,Morning 06-12,Mumbai,free_delivery,561,41
+Week 8,Morning 06-12,Mumbai,control,554,38
+Week 8,Afternoon 12-18,All cities,All groups,5475,570
+Week 8,Afternoon 12-18,All cities,free_delivery,2721,285
+Week 8,Afternoon 12-18,All cities,control,2754,285
+Week 8,Afternoon 12-18,Bengaluru,All groups,1873,180
+Week 8,Afternoon 12-18,Bengaluru,free_delivery,914,92
+Week 8,Afternoon 12-18,Bengaluru,control,959,88
+Week 8,Afternoon 12-18,Gurugram,All groups,1020,110
+Week 8,Afternoon 12-18,Gurugram,free_delivery,510,43
+Week 8,Afternoon 12-18,Gurugram,control,510,67
+Week 8,Afternoon 12-18,Hyderabad,All groups,965,78
+Week 8,Afternoon 12-18,Hyderabad,free_delivery,476,47
+Week 8,Afternoon 12-18,Hyderabad,control,489,31
+Week 8,Afternoon 12-18,Mumbai,All groups,1617,202
+Week 8,Afternoon 12-18,Mumbai,free_delivery,821,103
+Week 8,Afternoon 12-18,Mumbai,control,796,99
+Week 8,Evening 18-24,All cities,All groups,7109,897
+Week 8,Evening 18-24,All cities,free_delivery,3558,432
+Week 8,Evening 18-24,All cities,control,3551,465
+Week 8,Evening 18-24,Bengaluru,All groups,2484,300
+Week 8,Evening 18-24,Bengaluru,free_delivery,1265,136
+Week 8,Evening 18-24,Bengaluru,control,1219,164
+Week 8,Evening 18-24,Gurugram,All groups,1276,169
+Week 8,Evening 18-24,Gurugram,free_delivery,652,91
+Week 8,Evening 18-24,Gurugram,control,624,78
+Week 8,Evening 18-24,Hyderabad,All groups,1232,167
+Week 8,Evening 18-24,Hyderabad,free_delivery,585,83
+Week 8,Evening 18-24,Hyderabad,control,647,84
+Week 8,Evening 18-24,Mumbai,All groups,2117,261
+Week 8,Evening 18-24,Mumbai,free_delivery,1056,122
+Week 8,Evening 18-24,Mumbai,control,1061,139
+Week 9,All hours,All cities,All groups,15598,4724
+Week 9,All hours,All cities,free_delivery,8018,2484
+Week 9,All hours,All cities,control,7580,2240
+Week 9,All hours,Bengaluru,All groups,5281,1646
+Week 9,All hours,Bengaluru,free_delivery,2732,858
+Week 9,All hours,Bengaluru,control,2549,788
+Week 9,All hours,Gurugram,All groups,2787,817
+Week 9,All hours,Gurugram,free_delivery,1426,436
+Week 9,All hours,Gurugram,control,1361,381
+Week 9,All hours,Hyderabad,All groups,2755,841
+Week 9,All hours,Hyderabad,free_delivery,1410,433
+Week 9,All hours,Hyderabad,control,1345,408
+Week 9,All hours,Mumbai,All groups,4775,1420
+Week 9,All hours,Mumbai,free_delivery,2450,757
+Week 9,All hours,Mumbai,control,2325,663
+Week 9,Night 00-04,All cities,All groups,3191,654
+Week 9,Night 00-04,All cities,free_delivery,1809,410
+Week 9,Night 00-04,All cities,control,1382,244
+Week 9,Night 00-04,Bengaluru,All groups,1125,225
+Week 9,Night 00-04,Bengaluru,free_delivery,617,135
+Week 9,Night 00-04,Bengaluru,control,508,90
+Week 9,Night 00-04,Gurugram,All groups,519,107
+Week 9,Night 00-04,Gurugram,free_delivery,304,77
+Week 9,Night 00-04,Gurugram,control,215,30
+Week 9,Night 00-04,Hyderabad,All groups,554,121
+Week 9,Night 00-04,Hyderabad,free_delivery,298,78
+Week 9,Night 00-04,Hyderabad,control,256,43
+Week 9,Night 00-04,Mumbai,All groups,993,201
+Week 9,Night 00-04,Mumbai,free_delivery,590,120
+Week 9,Night 00-04,Mumbai,control,403,81
+Week 9,Day 06-24,All cities,All groups,13460,3500
+Week 9,Day 06-24,All cities,free_delivery,6810,1759
+Week 9,Day 06-24,All cities,control,6650,1741
+Week 9,Day 06-24,Bengaluru,All groups,4536,1206
+Week 9,Day 06-24,Bengaluru,free_delivery,2324,607
+Week 9,Day 06-24,Bengaluru,control,2212,599
+Week 9,Day 06-24,Gurugram,All groups,2429,614
+Week 9,Day 06-24,Gurugram,free_delivery,1217,304
+Week 9,Day 06-24,Gurugram,control,1212,310
+Week 9,Day 06-24,Hyderabad,All groups,2389,618
+Week 9,Day 06-24,Hyderabad,free_delivery,1216,309
+Week 9,Day 06-24,Hyderabad,control,1173,309
+Week 9,Day 06-24,Mumbai,All groups,4106,1062
+Week 9,Day 06-24,Mumbai,free_delivery,2053,539
+Week 9,Day 06-24,Mumbai,control,2053,523
+Week 9,00-01,All cities,All groups,1523,134
+Week 9,00-01,All cities,free_delivery,881,86
+Week 9,00-01,All cities,control,642,48
+Week 9,00-01,Bengaluru,All groups,551,50
+Week 9,00-01,Bengaluru,free_delivery,311,29
+Week 9,00-01,Bengaluru,control,240,21
+Week 9,00-01,Gurugram,All groups,247,25
+Week 9,00-01,Gurugram,free_delivery,152,19
+Week 9,00-01,Gurugram,control,95,6
+Week 9,00-01,Hyderabad,All groups,247,18
+Week 9,00-01,Hyderabad,free_delivery,141,13
+Week 9,00-01,Hyderabad,control,106,5
+Week 9,00-01,Mumbai,All groups,478,41
+Week 9,00-01,Mumbai,free_delivery,277,25
+Week 9,00-01,Mumbai,control,201,16
+Week 9,01-02,All cities,All groups,1125,55
+Week 9,01-02,All cities,free_delivery,664,38
+Week 9,01-02,All cities,control,461,17
+Week 9,01-02,Bengaluru,All groups,388,17
+Week 9,01-02,Bengaluru,free_delivery,213,11
+Week 9,01-02,Bengaluru,control,175,6
+Week 9,01-02,Gurugram,All groups,175,4
+Week 9,01-02,Gurugram,free_delivery,116,1
+Week 9,01-02,Gurugram,control,59,3
+Week 9,01-02,Hyderabad,All groups,203,17
+Week 9,01-02,Hyderabad,free_delivery,110,12
+Week 9,01-02,Hyderabad,control,93,5
+Week 9,01-02,Mumbai,All groups,359,17
+Week 9,01-02,Mumbai,free_delivery,225,14
+Week 9,01-02,Mumbai,control,134,3
+Week 9,02-03,All cities,All groups,678,32
+Week 9,02-03,All cities,free_delivery,377,16
+Week 9,02-03,All cities,control,301,16
+Week 9,02-03,Bengaluru,All groups,227,10
+Week 9,02-03,Bengaluru,free_delivery,129,6
+Week 9,02-03,Bengaluru,control,98,4
+Week 9,02-03,Gurugram,All groups,117,7
+Week 9,02-03,Gurugram,free_delivery,65,3
+Week 9,02-03,Gurugram,control,52,4
+Week 9,02-03,Hyderabad,All groups,122,7
+Week 9,02-03,Hyderabad,free_delivery,63,3
+Week 9,02-03,Hyderabad,control,59,4
+Week 9,02-03,Mumbai,All groups,212,8
+Week 9,02-03,Mumbai,free_delivery,120,4
+Week 9,02-03,Mumbai,control,92,4
+Week 9,03-04,All cities,All groups,382,2
+Week 9,03-04,All cities,free_delivery,215,1
+Week 9,03-04,All cities,control,167,1
+Week 9,03-04,Bengaluru,All groups,138,0
+Week 9,03-04,Bengaluru,free_delivery,77,0
+Week 9,03-04,Bengaluru,control,61,0
+Week 9,03-04,Gurugram,All groups,65,1
+Week 9,03-04,Gurugram,free_delivery,35,0
+Week 9,03-04,Gurugram,control,30,1
+Week 9,03-04,Hyderabad,All groups,80,0
+Week 9,03-04,Hyderabad,free_delivery,47,0
+Week 9,03-04,Hyderabad,control,33,0
+Week 9,03-04,Mumbai,All groups,99,1
+Week 9,03-04,Mumbai,free_delivery,56,1
+Week 9,03-04,Mumbai,control,43,0
+Week 9,Morning 06-12,All cities,All groups,3522,219
+Week 9,Morning 06-12,All cities,free_delivery,1763,116
+Week 9,Morning 06-12,All cities,control,1759,103
+Week 9,Morning 06-12,Bengaluru,All groups,1166,69
+Week 9,Morning 06-12,Bengaluru,free_delivery,587,39
+Week 9,Morning 06-12,Bengaluru,control,579,30
+Week 9,Morning 06-12,Gurugram,All groups,658,41
+Week 9,Morning 06-12,Gurugram,free_delivery,331,24
+Week 9,Morning 06-12,Gurugram,control,327,17
+Week 9,Morning 06-12,Hyderabad,All groups,632,46
+Week 9,Morning 06-12,Hyderabad,free_delivery,323,23
+Week 9,Morning 06-12,Hyderabad,control,309,23
+Week 9,Morning 06-12,Mumbai,All groups,1066,63
+Week 9,Morning 06-12,Mumbai,free_delivery,522,30
+Week 9,Morning 06-12,Mumbai,control,544,33
+Week 9,Afternoon 12-18,All cities,All groups,5559,568
+Week 9,Afternoon 12-18,All cities,free_delivery,2853,287
+Week 9,Afternoon 12-18,All cities,control,2706,281
+Week 9,Afternoon 12-18,Bengaluru,All groups,1863,191
+Week 9,Afternoon 12-18,Bengaluru,free_delivery,967,105
+Week 9,Afternoon 12-18,Bengaluru,control,896,86
+Week 9,Afternoon 12-18,Gurugram,All groups,978,94
+Week 9,Afternoon 12-18,Gurugram,free_delivery,497,47
+Week 9,Afternoon 12-18,Gurugram,control,481,47
+Week 9,Afternoon 12-18,Hyderabad,All groups,990,109
+Week 9,Afternoon 12-18,Hyderabad,free_delivery,494,48
+Week 9,Afternoon 12-18,Hyderabad,control,496,61
+Week 9,Afternoon 12-18,Mumbai,All groups,1728,174
+Week 9,Afternoon 12-18,Mumbai,free_delivery,895,87
+Week 9,Afternoon 12-18,Mumbai,control,833,87
+Week 9,Evening 18-24,All cities,All groups,6973,945
+Week 9,Evening 18-24,All cities,free_delivery,3487,459
+Week 9,Evening 18-24,All cities,control,3486,486
+Week 9,Evening 18-24,Bengaluru,All groups,2388,347
+Week 9,Evening 18-24,Bengaluru,free_delivery,1194,170
+Week 9,Evening 18-24,Bengaluru,control,1194,177
+Week 9,Evening 18-24,Gurugram,All groups,1245,181
+Week 9,Evening 18-24,Gurugram,free_delivery,612,87
+Week 9,Evening 18-24,Gurugram,control,633,94
+Week 9,Evening 18-24,Hyderabad,All groups,1237,146
+Week 9,Evening 18-24,Hyderabad,free_delivery,636,68
+Week 9,Evening 18-24,Hyderabad,control,601,78
+Week 9,Evening 18-24,Mumbai,All groups,2103,271
+Week 9,Evening 18-24,Mumbai,free_delivery,1045,134
+Week 9,Evening 18-24,Mumbai,control,1058,137
+Week 10,All hours,All cities,All groups,15724,4621
+Week 10,All hours,All cities,free_delivery,7979,2398
+Week 10,All hours,All cities,control,7745,2223
+Week 10,All hours,Bengaluru,All groups,5301,1590
+Week 10,All hours,Bengaluru,free_delivery,2702,859
+Week 10,All hours,Bengaluru,control,2599,731
+Week 10,All hours,Gurugram,All groups,2787,777
+Week 10,All hours,Gurugram,free_delivery,1407,387
+Week 10,All hours,Gurugram,control,1380,390
+Week 10,All hours,Hyderabad,All groups,2852,822
+Week 10,All hours,Hyderabad,free_delivery,1438,405
+Week 10,All hours,Hyderabad,control,1414,417
+Week 10,All hours,Mumbai,All groups,4784,1432
+Week 10,All hours,Mumbai,free_delivery,2432,747
+Week 10,All hours,Mumbai,control,2352,685
+Week 10,Night 00-04,All cities,All groups,3128,540
+Week 10,Night 00-04,All cities,free_delivery,1718,325
+Week 10,Night 00-04,All cities,control,1410,215
+Week 10,Night 00-04,Bengaluru,All groups,1087,182
+Week 10,Night 00-04,Bengaluru,free_delivery,589,107
+Week 10,Night 00-04,Bengaluru,control,498,75
+Week 10,Night 00-04,Gurugram,All groups,555,100
+Week 10,Night 00-04,Gurugram,free_delivery,299,62
+Week 10,Night 00-04,Gurugram,control,256,38
+Week 10,Night 00-04,Hyderabad,All groups,541,92
+Week 10,Night 00-04,Hyderabad,free_delivery,295,55
+Week 10,Night 00-04,Hyderabad,control,246,37
+Week 10,Night 00-04,Mumbai,All groups,945,166
+Week 10,Night 00-04,Mumbai,free_delivery,535,101
+Week 10,Night 00-04,Mumbai,control,410,65
+Week 10,Day 06-24,All cities,All groups,13598,3523
+Week 10,Day 06-24,All cities,free_delivery,6808,1779
+Week 10,Day 06-24,All cities,control,6790,1744
+Week 10,Day 06-24,Bengaluru,All groups,4567,1208
+Week 10,Day 06-24,Bengaluru,free_delivery,2306,639
+Week 10,Day 06-24,Bengaluru,control,2261,569
+Week 10,Day 06-24,Gurugram,All groups,2405,582
+Week 10,Day 06-24,Gurugram,free_delivery,1197,283
+Week 10,Day 06-24,Gurugram,control,1208,299
+Week 10,Day 06-24,Hyderabad,All groups,2480,620
+Week 10,Day 06-24,Hyderabad,free_delivery,1226,297
+Week 10,Day 06-24,Hyderabad,control,1254,323
+Week 10,Day 06-24,Mumbai,All groups,4146,1113
+Week 10,Day 06-24,Mumbai,free_delivery,2079,560
+Week 10,Day 06-24,Mumbai,control,2067,553
+Week 10,00-01,All cities,All groups,1463,135
+Week 10,00-01,All cities,free_delivery,826,83
+Week 10,00-01,All cities,control,637,52
+Week 10,00-01,Bengaluru,All groups,512,41
+Week 10,00-01,Bengaluru,free_delivery,288,21
+Week 10,00-01,Bengaluru,control,224,20
+Week 10,00-01,Gurugram,All groups,249,25
+Week 10,00-01,Gurugram,free_delivery,135,18
+Week 10,00-01,Gurugram,control,114,7
+Week 10,00-01,Hyderabad,All groups,253,23
+Week 10,00-01,Hyderabad,free_delivery,143,14
+Week 10,00-01,Hyderabad,control,110,9
+Week 10,00-01,Mumbai,All groups,449,46
+Week 10,00-01,Mumbai,free_delivery,260,30
+Week 10,00-01,Mumbai,control,189,16
+Week 10,01-02,All cities,All groups,1026,57
+Week 10,01-02,All cities,free_delivery,569,33
+Week 10,01-02,All cities,control,457,24
+Week 10,01-02,Bengaluru,All groups,369,17
+Week 10,01-02,Bengaluru,free_delivery,212,10
+Week 10,01-02,Bengaluru,control,157,7
+Week 10,01-02,Gurugram,All groups,184,17
+Week 10,01-02,Gurugram,free_delivery,91,11
+Week 10,01-02,Gurugram,control,93,6
+Week 10,01-02,Hyderabad,All groups,162,9
+Week 10,01-02,Hyderabad,free_delivery,86,2
+Week 10,01-02,Hyderabad,control,76,7
+Week 10,01-02,Mumbai,All groups,311,14
+Week 10,01-02,Mumbai,free_delivery,180,10
+Week 10,01-02,Mumbai,control,131,4
+Week 10,02-03,All cities,All groups,667,20
+Week 10,02-03,All cities,free_delivery,365,10
+Week 10,02-03,All cities,control,302,10
+Week 10,02-03,Bengaluru,All groups,223,8
+Week 10,02-03,Bengaluru,free_delivery,121,5
+Week 10,02-03,Bengaluru,control,102,3
+Week 10,02-03,Gurugram,All groups,138,3
+Week 10,02-03,Gurugram,free_delivery,83,2
+Week 10,02-03,Gurugram,control,55,1
+Week 10,02-03,Hyderabad,All groups,120,3
+Week 10,02-03,Hyderabad,free_delivery,62,2
+Week 10,02-03,Hyderabad,control,58,1
+Week 10,02-03,Mumbai,All groups,186,6
+Week 10,02-03,Mumbai,free_delivery,99,1
+Week 10,02-03,Mumbai,control,87,5
+Week 10,03-04,All cities,All groups,370,8
+Week 10,03-04,All cities,free_delivery,212,5
+Week 10,03-04,All cities,control,158,3
+Week 10,03-04,Bengaluru,All groups,125,4
+Week 10,03-04,Bengaluru,free_delivery,63,1
+Week 10,03-04,Bengaluru,control,62,3
+Week 10,03-04,Gurugram,All groups,65,0
+Week 10,03-04,Gurugram,free_delivery,41,0
+Week 10,03-04,Gurugram,control,24,0
+Week 10,03-04,Hyderabad,All groups,71,2
+Week 10,03-04,Hyderabad,free_delivery,45,2
+Week 10,03-04,Hyderabad,control,26,0
+Week 10,03-04,Mumbai,All groups,109,2
+Week 10,03-04,Mumbai,free_delivery,63,2
+Week 10,03-04,Mumbai,control,46,0
+Week 10,Morning 06-12,All cities,All groups,3608,226
+Week 10,Morning 06-12,All cities,free_delivery,1820,115
+Week 10,Morning 06-12,All cities,control,1788,111
+Week 10,Morning 06-12,Bengaluru,All groups,1223,65
+Week 10,Morning 06-12,Bengaluru,free_delivery,633,37
+Week 10,Morning 06-12,Bengaluru,control,590,28
+Week 10,Morning 06-12,Gurugram,All groups,612,44
+Week 10,Morning 06-12,Gurugram,free_delivery,303,20
+Week 10,Morning 06-12,Gurugram,control,309,24
+Week 10,Morning 06-12,Hyderabad,All groups,677,49
+Week 10,Morning 06-12,Hyderabad,free_delivery,345,22
+Week 10,Morning 06-12,Hyderabad,control,332,27
+Week 10,Morning 06-12,Mumbai,All groups,1096,68
+Week 10,Morning 06-12,Mumbai,free_delivery,539,36
+Week 10,Morning 06-12,Mumbai,control,557,32
+Week 10,Afternoon 12-18,All cities,All groups,5612,589
+Week 10,Afternoon 12-18,All cities,free_delivery,2799,299
+Week 10,Afternoon 12-18,All cities,control,2813,290
+Week 10,Afternoon 12-18,Bengaluru,All groups,1846,183
+Week 10,Afternoon 12-18,Bengaluru,free_delivery,919,98
+Week 10,Afternoon 12-18,Bengaluru,control,927,85
+Week 10,Afternoon 12-18,Gurugram,All groups,1012,97
+Week 10,Afternoon 12-18,Gurugram,free_delivery,505,40
+Week 10,Afternoon 12-18,Gurugram,control,507,57
+Week 10,Afternoon 12-18,Hyderabad,All groups,1050,105
+Week 10,Afternoon 12-18,Hyderabad,free_delivery,510,50
+Week 10,Afternoon 12-18,Hyderabad,control,540,55
+Week 10,Afternoon 12-18,Mumbai,All groups,1704,204
+Week 10,Afternoon 12-18,Mumbai,free_delivery,865,111
+Week 10,Afternoon 12-18,Mumbai,control,839,93
+Week 10,Evening 18-24,All cities,All groups,7043,901
+Week 10,Evening 18-24,All cities,free_delivery,3527,451
+Week 10,Evening 18-24,All cities,control,3516,450
+Week 10,Evening 18-24,Bengaluru,All groups,2393,323
+Week 10,Evening 18-24,Bengaluru,free_delivery,1226,169
+Week 10,Evening 18-24,Bengaluru,control,1167,154
+Week 10,Evening 18-24,Gurugram,All groups,1235,150
+Week 10,Evening 18-24,Gurugram,free_delivery,611,76
+Week 10,Evening 18-24,Gurugram,control,624,74
+Week 10,Evening 18-24,Hyderabad,All groups,1225,141
+Week 10,Evening 18-24,Hyderabad,free_delivery,593,73
+Week 10,Evening 18-24,Hyderabad,control,632,68
+Week 10,Evening 18-24,Mumbai,All groups,2190,287
+Week 10,Evening 18-24,Mumbai,free_delivery,1097,133
+Week 10,Evening 18-24,Mumbai,control,1093,154
+Week 11,All hours,All cities,All groups,15694,4670
+Week 11,All hours,All cities,free_delivery,7934,2399
+Week 11,All hours,All cities,control,7760,2271
+Week 11,All hours,Bengaluru,All groups,5294,1554
+Week 11,All hours,Bengaluru,free_delivery,2722,794
+Week 11,All hours,Bengaluru,control,2572,760
+Week 11,All hours,Gurugram,All groups,2822,846
+Week 11,All hours,Gurugram,free_delivery,1413,445
+Week 11,All hours,Gurugram,control,1409,401
+Week 11,All hours,Hyderabad,All groups,2792,817
+Week 11,All hours,Hyderabad,free_delivery,1393,388
+Week 11,All hours,Hyderabad,control,1399,429
+Week 11,All hours,Mumbai,All groups,4786,1453
+Week 11,All hours,Mumbai,free_delivery,2406,772
+Week 11,All hours,Mumbai,control,2380,681
+Week 11,Night 00-04,All cities,All groups,3099,614
+Week 11,Night 00-04,All cities,free_delivery,1618,345
+Week 11,Night 00-04,All cities,control,1481,269
+Week 11,Night 00-04,Bengaluru,All groups,1080,211
+Week 11,Night 00-04,Bengaluru,free_delivery,570,120
+Week 11,Night 00-04,Bengaluru,control,510,91
+Week 11,Night 00-04,Gurugram,All groups,557,112
+Week 11,Night 00-04,Gurugram,free_delivery,288,61
+Week 11,Night 00-04,Gurugram,control,269,51
+Week 11,Night 00-04,Hyderabad,All groups,542,107
+Week 11,Night 00-04,Hyderabad,free_delivery,281,58
+Week 11,Night 00-04,Hyderabad,control,261,49
+Week 11,Night 00-04,Mumbai,All groups,920,184
+Week 11,Night 00-04,Mumbai,free_delivery,479,106
+Week 11,Night 00-04,Mumbai,control,441,78
+Week 11,Day 06-24,All cities,All groups,13587,3526
+Week 11,Day 06-24,All cities,free_delivery,6835,1780
+Week 11,Day 06-24,All cities,control,6752,1746
+Week 11,Day 06-24,Bengaluru,All groups,4554,1151
+Week 11,Day 06-24,Bengaluru,free_delivery,2328,583
+Week 11,Day 06-24,Bengaluru,control,2226,568
+Week 11,Day 06-24,Gurugram,All groups,2452,627
+Week 11,Day 06-24,Gurugram,free_delivery,1227,330
+Week 11,Day 06-24,Gurugram,control,1225,297
+Week 11,Day 06-24,Hyderabad,All groups,2415,621
+Week 11,Day 06-24,Hyderabad,free_delivery,1196,280
+Week 11,Day 06-24,Hyderabad,control,1219,341
+Week 11,Day 06-24,Mumbai,All groups,4166,1127
+Week 11,Day 06-24,Mumbai,free_delivery,2084,587
+Week 11,Day 06-24,Mumbai,control,2082,540
+Week 11,00-01,All cities,All groups,1446,125
+Week 11,00-01,All cities,free_delivery,756,69
+Week 11,00-01,All cities,control,690,56
+Week 11,00-01,Bengaluru,All groups,492,44
+Week 11,00-01,Bengaluru,free_delivery,252,26
+Week 11,00-01,Bengaluru,control,240,18
+Week 11,00-01,Gurugram,All groups,262,24
+Week 11,00-01,Gurugram,free_delivery,138,11
+Week 11,00-01,Gurugram,control,124,13
+Week 11,00-01,Hyderabad,All groups,256,16
+Week 11,00-01,Hyderabad,free_delivery,132,6
+Week 11,00-01,Hyderabad,control,124,10
+Week 11,00-01,Mumbai,All groups,436,41
+Week 11,00-01,Mumbai,free_delivery,234,26
+Week 11,00-01,Mumbai,control,202,15
+Week 11,01-02,All cities,All groups,1064,60
+Week 11,01-02,All cities,free_delivery,550,35
+Week 11,01-02,All cities,control,514,25
+Week 11,01-02,Bengaluru,All groups,363,17
+Week 11,01-02,Bengaluru,free_delivery,182,9
+Week 11,01-02,Bengaluru,control,181,8
+Week 11,01-02,Gurugram,All groups,205,15
+Week 11,01-02,Gurugram,free_delivery,108,9
+Week 11,01-02,Gurugram,control,97,6
+Week 11,01-02,Hyderabad,All groups,179,9
+Week 11,01-02,Hyderabad,free_delivery,99,6
+Week 11,01-02,Hyderabad,control,80,3
+Week 11,01-02,Mumbai,All groups,317,19
+Week 11,01-02,Mumbai,free_delivery,161,11
+Week 11,01-02,Mumbai,control,156,8
+Week 11,02-03,All cities,All groups,657,23
+Week 11,02-03,All cities,free_delivery,343,19
+Week 11,02-03,All cities,control,314,4
+Week 11,02-03,Bengaluru,All groups,239,13
+Week 11,02-03,Bengaluru,free_delivery,136,10
+Week 11,02-03,Bengaluru,control,103,3
+Week 11,02-03,Gurugram,All groups,97,3
+Week 11,02-03,Gurugram,free_delivery,48,3
+Week 11,02-03,Gurugram,control,49,0
+Week 11,02-03,Hyderabad,All groups,126,0
+Week 11,02-03,Hyderabad,free_delivery,60,0
+Week 11,02-03,Hyderabad,control,66,0
+Week 11,02-03,Mumbai,All groups,195,7
+Week 11,02-03,Mumbai,free_delivery,99,6
+Week 11,02-03,Mumbai,control,96,1
+Week 11,03-04,All cities,All groups,403,7
+Week 11,03-04,All cities,free_delivery,229,6
+Week 11,03-04,All cities,control,174,1
+Week 11,03-04,Bengaluru,All groups,145,1
+Week 11,03-04,Bengaluru,free_delivery,82,1
+Week 11,03-04,Bengaluru,control,63,0
+Week 11,03-04,Gurugram,All groups,77,2
+Week 11,03-04,Gurugram,free_delivery,43,1
+Week 11,03-04,Gurugram,control,34,1
+Week 11,03-04,Hyderabad,All groups,68,1
+Week 11,03-04,Hyderabad,free_delivery,38,1
+Week 11,03-04,Hyderabad,control,30,0
+Week 11,03-04,Mumbai,All groups,113,3
+Week 11,03-04,Mumbai,free_delivery,66,3
+Week 11,03-04,Mumbai,control,47,0
+Week 11,Morning 06-12,All cities,All groups,3642,228
+Week 11,Morning 06-12,All cities,free_delivery,1832,118
+Week 11,Morning 06-12,All cities,control,1810,110
+Week 11,Morning 06-12,Bengaluru,All groups,1199,77
+Week 11,Morning 06-12,Bengaluru,free_delivery,626,37
+Week 11,Morning 06-12,Bengaluru,control,573,40
+Week 11,Morning 06-12,Gurugram,All groups,646,43
+Week 11,Morning 06-12,Gurugram,free_delivery,322,24
+Week 11,Morning 06-12,Gurugram,control,324,19
+Week 11,Morning 06-12,Hyderabad,All groups,668,45
+Week 11,Morning 06-12,Hyderabad,free_delivery,314,18
+Week 11,Morning 06-12,Hyderabad,control,354,27
+Week 11,Morning 06-12,Mumbai,All groups,1129,63
+Week 11,Morning 06-12,Mumbai,free_delivery,570,39
+Week 11,Morning 06-12,Mumbai,control,559,24
+Week 11,Afternoon 12-18,All cities,All groups,5549,579
+Week 11,Afternoon 12-18,All cities,free_delivery,2753,281
+Week 11,Afternoon 12-18,All cities,control,2796,298
+Week 11,Afternoon 12-18,Bengaluru,All groups,1832,177
+Week 11,Afternoon 12-18,Bengaluru,free_delivery,894,77
+Week 11,Afternoon 12-18,Bengaluru,control,938,100
+Week 11,Afternoon 12-18,Gurugram,All groups,1023,115
+Week 11,Afternoon 12-18,Gurugram,free_delivery,534,59
+Week 11,Afternoon 12-18,Gurugram,control,489,56
+Week 11,Afternoon 12-18,Hyderabad,All groups,963,106
+Week 11,Afternoon 12-18,Hyderabad,free_delivery,475,47
+Week 11,Afternoon 12-18,Hyderabad,control,488,59
+Week 11,Afternoon 12-18,Mumbai,All groups,1731,181
+Week 11,Afternoon 12-18,Mumbai,free_delivery,850,98
+Week 11,Afternoon 12-18,Mumbai,control,881,83
+Week 11,Evening 18-24,All cities,All groups,7091,898
+Week 11,Evening 18-24,All cities,free_delivery,3603,456
+Week 11,Evening 18-24,All cities,control,3488,442
+Week 11,Evening 18-24,Bengaluru,All groups,2400,303
+Week 11,Evening 18-24,Bengaluru,free_delivery,1247,151
+Week 11,Evening 18-24,Bengaluru,control,1153,152
+Week 11,Evening 18-24,Gurugram,All groups,1257,147
+Week 11,Evening 18-24,Gurugram,free_delivery,628,73
+Week 11,Evening 18-24,Gurugram,control,629,74
+Week 11,Evening 18-24,Hyderabad,All groups,1254,154
+Week 11,Evening 18-24,Hyderabad,free_delivery,623,77
+Week 11,Evening 18-24,Hyderabad,control,631,77
+Week 11,Evening 18-24,Mumbai,All groups,2180,294
+Week 11,Evening 18-24,Mumbai,free_delivery,1105,155
+Week 11,Evening 18-24,Mumbai,control,1075,139
+Week 12,All hours,All cities,All groups,15538,4523
+Week 12,All hours,All cities,free_delivery,7844,2325
+Week 12,All hours,All cities,control,7694,2198
+Week 12,All hours,Bengaluru,All groups,5304,1547
+Week 12,All hours,Bengaluru,free_delivery,2715,811
+Week 12,All hours,Bengaluru,control,2589,736
+Week 12,All hours,Gurugram,All groups,2794,779
+Week 12,All hours,Gurugram,free_delivery,1391,398
+Week 12,All hours,Gurugram,control,1403,381
+Week 12,All hours,Hyderabad,All groups,2732,798
+Week 12,All hours,Hyderabad,free_delivery,1329,407
+Week 12,All hours,Hyderabad,control,1403,391
+Week 12,All hours,Mumbai,All groups,4708,1399
+Week 12,All hours,Mumbai,free_delivery,2409,709
+Week 12,All hours,Mumbai,control,2299,690
+Week 12,Night 00-04,All cities,All groups,2989,506
+Week 12,Night 00-04,All cities,free_delivery,1579,286
+Week 12,Night 00-04,All cities,control,1410,220
+Week 12,Night 00-04,Bengaluru,All groups,1016,181
+Week 12,Night 00-04,Bengaluru,free_delivery,541,112
+Week 12,Night 00-04,Bengaluru,control,475,69
+Week 12,Night 00-04,Gurugram,All groups,548,96
+Week 12,Night 00-04,Gurugram,free_delivery,281,53
+Week 12,Night 00-04,Gurugram,control,267,43
+Week 12,Night 00-04,Hyderabad,All groups,505,90
+Week 12,Night 00-04,Hyderabad,free_delivery,267,49
+Week 12,Night 00-04,Hyderabad,control,238,41
+Week 12,Night 00-04,Mumbai,All groups,920,139
+Week 12,Night 00-04,Mumbai,free_delivery,490,72
+Week 12,Night 00-04,Mumbai,control,430,67
+Week 12,Day 06-24,All cities,All groups,13519,3500
+Week 12,Day 06-24,All cities,free_delivery,6781,1774
+Week 12,Day 06-24,All cities,control,6738,1726
+Week 12,Day 06-24,Bengaluru,All groups,4610,1190
+Week 12,Day 06-24,Bengaluru,free_delivery,2346,610
+Week 12,Day 06-24,Bengaluru,control,2264,580
+Week 12,Day 06-24,Gurugram,All groups,2421,587
+Week 12,Day 06-24,Gurugram,free_delivery,1202,296
+Week 12,Day 06-24,Gurugram,control,1219,291
+Week 12,Day 06-24,Hyderabad,All groups,2384,633
+Week 12,Day 06-24,Hyderabad,free_delivery,1144,318
+Week 12,Day 06-24,Hyderabad,control,1240,315
+Week 12,Day 06-24,Mumbai,All groups,4104,1090
+Week 12,Day 06-24,Mumbai,free_delivery,2089,550
+Week 12,Day 06-24,Mumbai,control,2015,540
+Week 12,00-01,All cities,All groups,1347,92
+Week 12,00-01,All cities,free_delivery,713,53
+Week 12,00-01,All cities,control,634,39
+Week 12,00-01,Bengaluru,All groups,469,26
+Week 12,00-01,Bengaluru,free_delivery,248,15
+Week 12,00-01,Bengaluru,control,221,11
+Week 12,00-01,Gurugram,All groups,235,18
+Week 12,00-01,Gurugram,free_delivery,121,11
+Week 12,00-01,Gurugram,control,114,7
+Week 12,00-01,Hyderabad,All groups,236,23
+Week 12,00-01,Hyderabad,free_delivery,124,12
+Week 12,00-01,Hyderabad,control,112,11
+Week 12,00-01,Mumbai,All groups,407,25
+Week 12,00-01,Mumbai,free_delivery,220,15
+Week 12,00-01,Mumbai,control,187,10
+Week 12,01-02,All cities,All groups,1037,51
+Week 12,01-02,All cities,free_delivery,567,26
+Week 12,01-02,All cities,control,470,25
+Week 12,01-02,Bengaluru,All groups,345,19
+Week 12,01-02,Bengaluru,free_delivery,199,13
+Week 12,01-02,Bengaluru,control,146,6
+Week 12,01-02,Gurugram,All groups,192,9
+Week 12,01-02,Gurugram,free_delivery,104,3
+Week 12,01-02,Gurugram,control,88,6
+Week 12,01-02,Hyderabad,All groups,167,9
+Week 12,01-02,Hyderabad,free_delivery,89,4
+Week 12,01-02,Hyderabad,control,78,5
+Week 12,01-02,Mumbai,All groups,333,14
+Week 12,01-02,Mumbai,free_delivery,175,6
+Week 12,01-02,Mumbai,control,158,8
+Week 12,02-03,All cities,All groups,617,18
+Week 12,02-03,All cities,free_delivery,338,10
+Week 12,02-03,All cities,control,279,8
+Week 12,02-03,Bengaluru,All groups,211,10
+Week 12,02-03,Bengaluru,free_delivery,118,6
+Week 12,02-03,Bengaluru,control,93,4
+Week 12,02-03,Gurugram,All groups,122,3
+Week 12,02-03,Gurugram,free_delivery,62,1
+Week 12,02-03,Gurugram,control,60,2
+Week 12,02-03,Hyderabad,All groups,111,3
+Week 12,02-03,Hyderabad,free_delivery,56,3
+Week 12,02-03,Hyderabad,control,55,0
+Week 12,02-03,Mumbai,All groups,173,2
+Week 12,02-03,Mumbai,free_delivery,102,0
+Week 12,02-03,Mumbai,control,71,2
+Week 12,03-04,All cities,All groups,380,10
+Week 12,03-04,All cities,free_delivery,189,7
+Week 12,03-04,All cities,control,191,3
+Week 12,03-04,Bengaluru,All groups,136,2
+Week 12,03-04,Bengaluru,free_delivery,67,1
+Week 12,03-04,Bengaluru,control,69,1
+Week 12,03-04,Gurugram,All groups,73,4
+Week 12,03-04,Gurugram,free_delivery,37,2
+Week 12,03-04,Gurugram,control,36,2
+Week 12,03-04,Hyderabad,All groups,56,1
+Week 12,03-04,Hyderabad,free_delivery,33,1
+Week 12,03-04,Hyderabad,control,23,0
+Week 12,03-04,Mumbai,All groups,115,3
+Week 12,03-04,Mumbai,free_delivery,52,3
+Week 12,03-04,Mumbai,control,63,0
+Week 12,Morning 06-12,All cities,All groups,3498,234
+Week 12,Morning 06-12,All cities,free_delivery,1763,132
+Week 12,Morning 06-12,All cities,control,1735,102
+Week 12,Morning 06-12,Bengaluru,All groups,1155,89
+Week 12,Morning 06-12,Bengaluru,free_delivery,585,53
+Week 12,Morning 06-12,Bengaluru,control,570,36
+Week 12,Morning 06-12,Gurugram,All groups,576,39
+Week 12,Morning 06-12,Gurugram,free_delivery,274,26
+Week 12,Morning 06-12,Gurugram,control,302,13
+Week 12,Morning 06-12,Hyderabad,All groups,663,39
+Week 12,Morning 06-12,Hyderabad,free_delivery,334,20
+Week 12,Morning 06-12,Hyderabad,control,329,19
+Week 12,Morning 06-12,Mumbai,All groups,1104,67
+Week 12,Morning 06-12,Mumbai,free_delivery,570,33
+Week 12,Morning 06-12,Mumbai,control,534,34
+Week 12,Afternoon 12-18,All cities,All groups,5652,583
+Week 12,Afternoon 12-18,All cities,free_delivery,2860,309
+Week 12,Afternoon 12-18,All cities,control,2792,274
+Week 12,Afternoon 12-18,Bengaluru,All groups,1867,190
+Week 12,Afternoon 12-18,Bengaluru,free_delivery,967,103
+Week 12,Afternoon 12-18,Bengaluru,control,900,87
+Week 12,Afternoon 12-18,Gurugram,All groups,1023,95
+Week 12,Afternoon 12-18,Gurugram,free_delivery,519,49
+Week 12,Afternoon 12-18,Gurugram,control,504,46
+Week 12,Afternoon 12-18,Hyderabad,All groups,1022,107
+Week 12,Afternoon 12-18,Hyderabad,free_delivery,490,57
+Week 12,Afternoon 12-18,Hyderabad,control,532,50
+Week 12,Afternoon 12-18,Mumbai,All groups,1740,191
+Week 12,Afternoon 12-18,Mumbai,free_delivery,884,100
+Week 12,Afternoon 12-18,Mumbai,control,856,91
+Week 12,Evening 18-24,All cities,All groups,7001,922
+Week 12,Evening 18-24,All cities,free_delivery,3498,464
+Week 12,Evening 18-24,All cities,control,3503,458
+Week 12,Evening 18-24,Bengaluru,All groups,2473,323
+Week 12,Evening 18-24,Bengaluru,free_delivery,1251,168
+Week 12,Evening 18-24,Bengaluru,control,1222,155
+Week 12,Evening 18-24,Gurugram,All groups,1264,150
+Week 12,Evening 18-24,Gurugram,free_delivery,627,76
+Week 12,Evening 18-24,Gurugram,control,637,74
+Week 12,Evening 18-24,Hyderabad,All groups,1196,153
+Week 12,Evening 18-24,Hyderabad,free_delivery,574,78
+Week 12,Evening 18-24,Hyderabad,control,622,75
+Week 12,Evening 18-24,Mumbai,All groups,2068,296
+Week 12,Evening 18-24,Mumbai,free_delivery,1046,142
+Week 12,Evening 18-24,Mumbai,control,1022,154
+Week 13,All hours,All cities,All groups,15407,4509
+Week 13,All hours,All cities,free_delivery,7814,2356
+Week 13,All hours,All cities,control,7593,2153
+Week 13,All hours,Bengaluru,All groups,5273,1501
+Week 13,All hours,Bengaluru,free_delivery,2704,794
+Week 13,All hours,Bengaluru,control,2569,707
+Week 13,All hours,Gurugram,All groups,2775,820
+Week 13,All hours,Gurugram,free_delivery,1392,422
+Week 13,All hours,Gurugram,control,1383,398
+Week 13,All hours,Hyderabad,All groups,2702,773
+Week 13,All hours,Hyderabad,free_delivery,1329,385
+Week 13,All hours,Hyderabad,control,1373,388
+Week 13,All hours,Mumbai,All groups,4657,1415
+Week 13,All hours,Mumbai,free_delivery,2389,755
+Week 13,All hours,Mumbai,control,2268,660
+Week 13,Night 00-04,All cities,All groups,2961,500
+Week 13,Night 00-04,All cities,free_delivery,1543,273
+Week 13,Night 00-04,All cities,control,1418,227
+Week 13,Night 00-04,Bengaluru,All groups,1038,177
+Week 13,Night 00-04,Bengaluru,free_delivery,536,86
+Week 13,Night 00-04,Bengaluru,control,502,91
+Week 13,Night 00-04,Gurugram,All groups,520,94
+Week 13,Night 00-04,Gurugram,free_delivery,281,62
+Week 13,Night 00-04,Gurugram,control,239,32
+Week 13,Night 00-04,Hyderabad,All groups,506,90
+Week 13,Night 00-04,Hyderabad,free_delivery,249,46
+Week 13,Night 00-04,Hyderabad,control,257,44
+Week 13,Night 00-04,Mumbai,All groups,897,139
+Week 13,Night 00-04,Mumbai,free_delivery,477,79
+Week 13,Night 00-04,Mumbai,control,420,60
+Week 13,Day 06-24,All cities,All groups,13376,3481
+Week 13,Day 06-24,All cities,free_delivery,6751,1812
+Week 13,Day 06-24,All cities,control,6625,1669
+Week 13,Day 06-24,Bengaluru,All groups,4560,1147
+Week 13,Day 06-24,Bengaluru,free_delivery,2348,607
+Week 13,Day 06-24,Bengaluru,control,2212,540
+Week 13,Day 06-24,Gurugram,All groups,2406,633
+Week 13,Day 06-24,Gurugram,free_delivery,1188,319
+Week 13,Day 06-24,Gurugram,control,1218,314
+Week 13,Day 06-24,Hyderabad,All groups,2340,615
+Week 13,Day 06-24,Hyderabad,free_delivery,1145,308
+Week 13,Day 06-24,Hyderabad,control,1195,307
+Week 13,Day 06-24,Mumbai,All groups,4070,1086
+Week 13,Day 06-24,Mumbai,free_delivery,2070,578
+Week 13,Day 06-24,Mumbai,control,2000,508
+Week 13,00-01,All cities,All groups,1364,107
+Week 13,00-01,All cities,free_delivery,731,65
+Week 13,00-01,All cities,control,633,42
+Week 13,00-01,Bengaluru,All groups,472,30
+Week 13,00-01,Bengaluru,free_delivery,252,17
+Week 13,00-01,Bengaluru,control,220,13
+Week 13,00-01,Gurugram,All groups,233,19
+Week 13,00-01,Gurugram,free_delivery,122,16
+Week 13,00-01,Gurugram,control,111,3
+Week 13,00-01,Hyderabad,All groups,266,19
+Week 13,00-01,Hyderabad,free_delivery,133,12
+Week 13,00-01,Hyderabad,control,133,7
+Week 13,00-01,Mumbai,All groups,393,39
+Week 13,00-01,Mumbai,free_delivery,224,20
+Week 13,00-01,Mumbai,control,169,19
+Week 13,01-02,All cities,All groups,1003,61
+Week 13,01-02,All cities,free_delivery,523,30
+Week 13,01-02,All cities,control,480,31
+Week 13,01-02,Bengaluru,All groups,353,17
+Week 13,01-02,Bengaluru,free_delivery,180,9
+Week 13,01-02,Bengaluru,control,173,8
+Week 13,01-02,Gurugram,All groups,188,11
+Week 13,01-02,Gurugram,free_delivery,101,6
+Week 13,01-02,Gurugram,control,87,5
+Week 13,01-02,Hyderabad,All groups,162,18
+Week 13,01-02,Hyderabad,free_delivery,80,6
+Week 13,01-02,Hyderabad,control,82,12
+Week 13,01-02,Mumbai,All groups,300,15
+Week 13,01-02,Mumbai,free_delivery,162,9
+Week 13,01-02,Mumbai,control,138,6
+Week 13,02-03,All cities,All groups,609,17
+Week 13,02-03,All cities,free_delivery,301,9
+Week 13,02-03,All cities,control,308,8
+Week 13,02-03,Bengaluru,All groups,208,6
+Week 13,02-03,Bengaluru,free_delivery,94,2
+Week 13,02-03,Bengaluru,control,114,4
+Week 13,02-03,Gurugram,All groups,111,1
+Week 13,02-03,Gurugram,free_delivery,67,1
+Week 13,02-03,Gurugram,control,44,0
+Week 13,02-03,Hyderabad,All groups,91,3
+Week 13,02-03,Hyderabad,free_delivery,42,2
+Week 13,02-03,Hyderabad,control,49,1
+Week 13,02-03,Mumbai,All groups,199,7
+Week 13,02-03,Mumbai,free_delivery,98,4
+Week 13,02-03,Mumbai,control,101,3
+Week 13,03-04,All cities,All groups,360,7
+Week 13,03-04,All cities,free_delivery,196,3
+Week 13,03-04,All cities,control,164,4
+Week 13,03-04,Bengaluru,All groups,137,3
+Week 13,03-04,Bengaluru,free_delivery,73,1
+Week 13,03-04,Bengaluru,control,64,2
+Week 13,03-04,Gurugram,All groups,64,2
+Week 13,03-04,Gurugram,free_delivery,41,2
+Week 13,03-04,Gurugram,control,23,0
+Week 13,03-04,Hyderabad,All groups,54,0
+Week 13,03-04,Hyderabad,free_delivery,29,0
+Week 13,03-04,Hyderabad,control,25,0
+Week 13,03-04,Mumbai,All groups,105,2
+Week 13,03-04,Mumbai,free_delivery,53,0
+Week 13,03-04,Mumbai,control,52,2
+Week 13,Morning 06-12,All cities,All groups,3505,220
+Week 13,Morning 06-12,All cities,free_delivery,1769,115
+Week 13,Morning 06-12,All cities,control,1736,105
+Week 13,Morning 06-12,Bengaluru,All groups,1212,76
+Week 13,Morning 06-12,Bengaluru,free_delivery,645,39
+Week 13,Morning 06-12,Bengaluru,control,567,37
+Week 13,Morning 06-12,Gurugram,All groups,597,35
+Week 13,Morning 06-12,Gurugram,free_delivery,289,20
+Week 13,Morning 06-12,Gurugram,control,308,15
+Week 13,Morning 06-12,Hyderabad,All groups,596,30
+Week 13,Morning 06-12,Hyderabad,free_delivery,287,14
+Week 13,Morning 06-12,Hyderabad,control,309,16
+Week 13,Morning 06-12,Mumbai,All groups,1100,79
+Week 13,Morning 06-12,Mumbai,free_delivery,548,42
+Week 13,Morning 06-12,Mumbai,control,552,37
+Week 13,Afternoon 12-18,All cities,All groups,5485,556
+Week 13,Afternoon 12-18,All cities,free_delivery,2732,296
+Week 13,Afternoon 12-18,All cities,control,2753,260
+Week 13,Afternoon 12-18,Bengaluru,All groups,1851,178
+Week 13,Afternoon 12-18,Bengaluru,free_delivery,935,89
+Week 13,Afternoon 12-18,Bengaluru,control,916,89
+Week 13,Afternoon 12-18,Gurugram,All groups,1014,111
+Week 13,Afternoon 12-18,Gurugram,free_delivery,491,60
+Week 13,Afternoon 12-18,Gurugram,control,523,51
+Week 13,Afternoon 12-18,Hyderabad,All groups,974,109
+Week 13,Afternoon 12-18,Hyderabad,free_delivery,482,59
+Week 13,Afternoon 12-18,Hyderabad,control,492,50
+Week 13,Afternoon 12-18,Mumbai,All groups,1646,158
+Week 13,Afternoon 12-18,Mumbai,free_delivery,824,88
+Week 13,Afternoon 12-18,Mumbai,control,822,70
+Week 13,Evening 18-24,All cities,All groups,6997,924
+Week 13,Evening 18-24,All cities,free_delivery,3604,478
+Week 13,Evening 18-24,All cities,control,3393,446
+Week 13,Evening 18-24,Bengaluru,All groups,2351,304
+Week 13,Evening 18-24,Bengaluru,free_delivery,1231,155
+Week 13,Evening 18-24,Bengaluru,control,1120,149
+Week 13,Evening 18-24,Gurugram,All groups,1274,157
+Week 13,Evening 18-24,Gurugram,free_delivery,650,73
+Week 13,Evening 18-24,Gurugram,control,624,84
+Week 13,Evening 18-24,Hyderabad,All groups,1238,166
+Week 13,Evening 18-24,Hyderabad,free_delivery,610,77
+Week 13,Evening 18-24,Hyderabad,control,628,89
+Week 13,Evening 18-24,Mumbai,All groups,2134,297
+Week 13,Evening 18-24,Mumbai,free_delivery,1113,173
+Week 13,Evening 18-24,Mumbai,control,1021,124
+Week 14,All hours,All cities,All groups,15676,4629
+Week 14,All hours,All cities,free_delivery,7937,2342
+Week 14,All hours,All cities,control,7739,2287
+Week 14,All hours,Bengaluru,All groups,5306,1530
+Week 14,All hours,Bengaluru,free_delivery,2688,784
+Week 14,All hours,Bengaluru,control,2618,746
+Week 14,All hours,Gurugram,All groups,2845,850
+Week 14,All hours,Gurugram,free_delivery,1421,424
+Week 14,All hours,Gurugram,control,1424,426
+Week 14,All hours,Hyderabad,All groups,2734,774
+Week 14,All hours,Hyderabad,free_delivery,1372,363
+Week 14,All hours,Hyderabad,control,1362,411
+Week 14,All hours,Mumbai,All groups,4791,1475
+Week 14,All hours,Mumbai,free_delivery,2456,771
+Week 14,All hours,Mumbai,control,2335,704
+Week 14,Night 00-04,All cities,All groups,3031,538
+Week 14,Night 00-04,All cities,free_delivery,1591,302
+Week 14,Night 00-04,All cities,control,1440,236
+Week 14,Night 00-04,Bengaluru,All groups,1006,182
+Week 14,Night 00-04,Bengaluru,free_delivery,525,103
+Week 14,Night 00-04,Bengaluru,control,481,79
+Week 14,Night 00-04,Gurugram,All groups,545,98
+Week 14,Night 00-04,Gurugram,free_delivery,279,55
+Week 14,Night 00-04,Gurugram,control,266,43
+Week 14,Night 00-04,Hyderabad,All groups,518,96
+Week 14,Night 00-04,Hyderabad,free_delivery,261,51
+Week 14,Night 00-04,Hyderabad,control,257,45
+Week 14,Night 00-04,Mumbai,All groups,962,162
+Week 14,Night 00-04,Mumbai,free_delivery,526,93
+Week 14,Night 00-04,Mumbai,control,436,69
+Week 14,Day 06-24,All cities,All groups,13644,3518
+Week 14,Day 06-24,All cities,free_delivery,6876,1743
+Week 14,Day 06-24,All cities,control,6768,1775
+Week 14,Day 06-24,Bengaluru,All groups,4656,1141
+Week 14,Day 06-24,Bengaluru,free_delivery,2365,563
+Week 14,Day 06-24,Bengaluru,control,2291,578
+Week 14,Day 06-24,Gurugram,All groups,2478,645
+Week 14,Day 06-24,Gurugram,free_delivery,1227,321
+Week 14,Day 06-24,Gurugram,control,1251,324
+Week 14,Day 06-24,Hyderabad,All groups,2370,592
+Week 14,Day 06-24,Hyderabad,free_delivery,1186,268
+Week 14,Day 06-24,Hyderabad,control,1184,324
+Week 14,Day 06-24,Mumbai,All groups,4140,1140
+Week 14,Day 06-24,Mumbai,free_delivery,2098,591
+Week 14,Day 06-24,Mumbai,control,2042,549
+Week 14,00-01,All cities,All groups,1408,93
+Week 14,00-01,All cities,free_delivery,745,51
+Week 14,00-01,All cities,control,663,42
+Week 14,00-01,Bengaluru,All groups,455,32
+Week 14,00-01,Bengaluru,free_delivery,226,20
+Week 14,00-01,Bengaluru,control,229,12
+Week 14,00-01,Gurugram,All groups,234,20
+Week 14,00-01,Gurugram,free_delivery,129,9
+Week 14,00-01,Gurugram,control,105,11
+Week 14,00-01,Hyderabad,All groups,259,15
+Week 14,00-01,Hyderabad,free_delivery,141,8
+Week 14,00-01,Hyderabad,control,118,7
+Week 14,00-01,Mumbai,All groups,460,26
+Week 14,00-01,Mumbai,free_delivery,249,14
+Week 14,00-01,Mumbai,control,211,12
+Week 14,01-02,All cities,All groups,1031,54
+Week 14,01-02,All cities,free_delivery,558,28
+Week 14,01-02,All cities,control,473,26
+Week 14,01-02,Bengaluru,All groups,383,22
+Week 14,01-02,Bengaluru,free_delivery,211,14
+Week 14,01-02,Bengaluru,control,172,8
+Week 14,01-02,Gurugram,All groups,184,8
+Week 14,01-02,Gurugram,free_delivery,104,4
+Week 14,01-02,Gurugram,control,80,4
+Week 14,01-02,Hyderabad,All groups,154,9
+Week 14,01-02,Hyderabad,free_delivery,75,5
+Week 14,01-02,Hyderabad,control,79,4
+Week 14,01-02,Mumbai,All groups,310,15
+Week 14,01-02,Mumbai,free_delivery,168,5
+Week 14,01-02,Mumbai,control,142,10
+Week 14,02-03,All cities,All groups,675,19
+Week 14,02-03,All cities,free_delivery,341,11
+Week 14,02-03,All cities,control,334,8
+Week 14,02-03,Bengaluru,All groups,204,7
+Week 14,02-03,Bengaluru,free_delivery,101,5
+Week 14,02-03,Bengaluru,control,103,2
+Week 14,02-03,Gurugram,All groups,123,3
+Week 14,02-03,Gurugram,free_delivery,56,1
+Week 14,02-03,Gurugram,control,67,2
+Week 14,02-03,Hyderabad,All groups,126,5
+Week 14,02-03,Hyderabad,free_delivery,59,2
+Week 14,02-03,Hyderabad,control,67,3
+Week 14,02-03,Mumbai,All groups,222,4
+Week 14,02-03,Mumbai,free_delivery,125,3
+Week 14,02-03,Mumbai,control,97,1
+Week 14,03-04,All cities,All groups,351,4
+Week 14,03-04,All cities,free_delivery,195,3
+Week 14,03-04,All cities,control,156,1
+Week 14,03-04,Bengaluru,All groups,111,2
+Week 14,03-04,Bengaluru,free_delivery,66,2
+Week 14,03-04,Bengaluru,control,45,0
+Week 14,03-04,Gurugram,All groups,81,1
+Week 14,03-04,Gurugram,free_delivery,37,0
+Week 14,03-04,Gurugram,control,44,1
+Week 14,03-04,Hyderabad,All groups,60,0
+Week 14,03-04,Hyderabad,free_delivery,31,0
+Week 14,03-04,Hyderabad,control,29,0
+Week 14,03-04,Mumbai,All groups,99,1
+Week 14,03-04,Mumbai,free_delivery,61,1
+Week 14,03-04,Mumbai,control,38,0
+Week 14,Morning 06-12,All cities,All groups,3633,247
+Week 14,Morning 06-12,All cities,free_delivery,1824,127
+Week 14,Morning 06-12,All cities,control,1809,120
+Week 14,Morning 06-12,Bengaluru,All groups,1211,91
+Week 14,Morning 06-12,Bengaluru,free_delivery,624,48
+Week 14,Morning 06-12,Bengaluru,control,587,43
+Week 14,Morning 06-12,Gurugram,All groups,683,43
+Week 14,Morning 06-12,Gurugram,free_delivery,323,20
+Week 14,Morning 06-12,Gurugram,control,360,23
+Week 14,Morning 06-12,Hyderabad,All groups,621,44
+Week 14,Morning 06-12,Hyderabad,free_delivery,301,22
+Week 14,Morning 06-12,Hyderabad,control,320,22
+Week 14,Morning 06-12,Mumbai,All groups,1118,69
+Week 14,Morning 06-12,Mumbai,free_delivery,576,37
+Week 14,Morning 06-12,Mumbai,control,542,32
+Week 14,Afternoon 12-18,All cities,All groups,5622,602
+Week 14,Afternoon 12-18,All cities,free_delivery,2780,276
+Week 14,Afternoon 12-18,All cities,control,2842,326
+Week 14,Afternoon 12-18,Bengaluru,All groups,1902,213
+Week 14,Afternoon 12-18,Bengaluru,free_delivery,936,102
+Week 14,Afternoon 12-18,Bengaluru,control,966,111
+Week 14,Afternoon 12-18,Gurugram,All groups,1057,105
+Week 14,Afternoon 12-18,Gurugram,free_delivery,524,45
+Week 14,Afternoon 12-18,Gurugram,control,533,60
+Week 14,Afternoon 12-18,Hyderabad,All groups,938,103
+Week 14,Afternoon 12-18,Hyderabad,free_delivery,461,44
+Week 14,Afternoon 12-18,Hyderabad,control,477,59
+Week 14,Afternoon 12-18,Mumbai,All groups,1725,181
+Week 14,Afternoon 12-18,Mumbai,free_delivery,859,85
+Week 14,Afternoon 12-18,Mumbai,control,866,96
+Week 14,Evening 18-24,All cities,All groups,7029,857
+Week 14,Evening 18-24,All cities,free_delivery,3599,437
+Week 14,Evening 18-24,All cities,control,3430,420
+Week 14,Evening 18-24,Bengaluru,All groups,2397,260
+Week 14,Evening 18-24,Bengaluru,free_delivery,1235,136
+Week 14,Evening 18-24,Bengaluru,control,1162,124
+Week 14,Evening 18-24,Gurugram,All groups,1221,141
+Week 14,Evening 18-24,Gurugram,free_delivery,633,68
+Week 14,Evening 18-24,Gurugram,control,588,73
+Week 14,Evening 18-24,Hyderabad,All groups,1252,147
+Week 14,Evening 18-24,Hyderabad,free_delivery,625,64
+Week 14,Evening 18-24,Hyderabad,control,627,83
+Week 14,Evening 18-24,Mumbai,All groups,2159,309
+Week 14,Evening 18-24,Mumbai,free_delivery,1106,169
+Week 14,Evening 18-24,Mumbai,control,1053,140
+Week 15,All hours,All cities,All groups,15459,4585
+Week 15,All hours,All cities,free_delivery,7884,2369
+Week 15,All hours,All cities,control,7575,2216
+Week 15,All hours,Bengaluru,All groups,5253,1541
+Week 15,All hours,Bengaluru,free_delivery,2722,806
+Week 15,All hours,Bengaluru,control,2531,735
+Week 15,All hours,Gurugram,All groups,2751,832
+Week 15,All hours,Gurugram,free_delivery,1397,423
+Week 15,All hours,Gurugram,control,1354,409
+Week 15,All hours,Hyderabad,All groups,2733,781
+Week 15,All hours,Hyderabad,free_delivery,1377,384
+Week 15,All hours,Hyderabad,control,1356,397
+Week 15,All hours,Mumbai,All groups,4722,1431
+Week 15,All hours,Mumbai,free_delivery,2388,756
+Week 15,All hours,Mumbai,control,2334,675
+Week 15,Night 00-04,All cities,All groups,2932,547
+Week 15,Night 00-04,All cities,free_delivery,1517,293
+Week 15,Night 00-04,All cities,control,1415,254
+Week 15,Night 00-04,Bengaluru,All groups,960,182
+Week 15,Night 00-04,Bengaluru,free_delivery,493,100
+Week 15,Night 00-04,Bengaluru,control,467,82
+Week 15,Night 00-04,Gurugram,All groups,534,108
+Week 15,Night 00-04,Gurugram,free_delivery,286,57
+Week 15,Night 00-04,Gurugram,control,248,51
+Week 15,Night 00-04,Hyderabad,All groups,528,83
+Week 15,Night 00-04,Hyderabad,free_delivery,267,39
+Week 15,Night 00-04,Hyderabad,control,261,44
+Week 15,Night 00-04,Mumbai,All groups,910,174
+Week 15,Night 00-04,Mumbai,free_delivery,471,97
+Week 15,Night 00-04,Mumbai,control,439,77
+Week 15,Day 06-24,All cities,All groups,13458,3526
+Week 15,Day 06-24,All cities,free_delivery,6842,1825
+Week 15,Day 06-24,All cities,control,6616,1701
+Week 15,Day 06-24,Bengaluru,All groups,4595,1194
+Week 15,Day 06-24,Bengaluru,free_delivery,2377,631
+Week 15,Day 06-24,Bengaluru,control,2218,563
+Week 15,Day 06-24,Gurugram,All groups,2377,635
+Week 15,Day 06-24,Gurugram,free_delivery,1200,317
+Week 15,Day 06-24,Gurugram,control,1177,318
+Week 15,Day 06-24,Hyderabad,All groups,2370,600
+Week 15,Day 06-24,Hyderabad,free_delivery,1191,295
+Week 15,Day 06-24,Hyderabad,control,1179,305
+Week 15,Day 06-24,Mumbai,All groups,4116,1097
+Week 15,Day 06-24,Mumbai,free_delivery,2074,582
+Week 15,Day 06-24,Mumbai,control,2042,515
+Week 15,00-01,All cities,All groups,1387,105
+Week 15,00-01,All cities,free_delivery,735,54
+Week 15,00-01,All cities,control,652,51
+Week 15,00-01,Bengaluru,All groups,476,43
+Week 15,00-01,Bengaluru,free_delivery,251,23
+Week 15,00-01,Bengaluru,control,225,20
+Week 15,00-01,Gurugram,All groups,244,22
+Week 15,00-01,Gurugram,free_delivery,132,13
+Week 15,00-01,Gurugram,control,112,9
+Week 15,00-01,Hyderabad,All groups,240,7
+Week 15,00-01,Hyderabad,free_delivery,123,2
+Week 15,00-01,Hyderabad,control,117,5
+Week 15,00-01,Mumbai,All groups,427,33
+Week 15,00-01,Mumbai,free_delivery,229,16
+Week 15,00-01,Mumbai,control,198,17
+Week 15,01-02,All cities,All groups,1048,73
+Week 15,01-02,All cities,free_delivery,558,41
+Week 15,01-02,All cities,control,490,32
+Week 15,01-02,Bengaluru,All groups,330,17
+Week 15,01-02,Bengaluru,free_delivery,180,9
+Week 15,01-02,Bengaluru,control,150,8
+Week 15,01-02,Gurugram,All groups,205,16
+Week 15,01-02,Gurugram,free_delivery,117,12
+Week 15,01-02,Gurugram,control,88,4
+Week 15,01-02,Hyderabad,All groups,193,12
+Week 15,01-02,Hyderabad,free_delivery,99,7
+Week 15,01-02,Hyderabad,control,94,5
+Week 15,01-02,Mumbai,All groups,320,28
+Week 15,01-02,Mumbai,free_delivery,162,13
+Week 15,01-02,Mumbai,control,158,15
+Week 15,02-03,All cities,All groups,599,22
+Week 15,02-03,All cities,free_delivery,302,13
+Week 15,02-03,All cities,control,297,9
+Week 15,02-03,Bengaluru,All groups,199,7
+Week 15,02-03,Bengaluru,free_delivery,99,3
+Week 15,02-03,Bengaluru,control,100,4
+Week 15,02-03,Gurugram,All groups,109,2
+Week 15,02-03,Gurugram,free_delivery,48,1
+Week 15,02-03,Gurugram,control,61,1
+Week 15,02-03,Hyderabad,All groups,105,4
+Week 15,02-03,Hyderabad,free_delivery,48,2
+Week 15,02-03,Hyderabad,control,57,2
+Week 15,02-03,Mumbai,All groups,186,9
+Week 15,02-03,Mumbai,free_delivery,107,7
+Week 15,02-03,Mumbai,control,79,2
+Week 15,03-04,All cities,All groups,321,4
+Week 15,03-04,All cities,free_delivery,147,1
+Week 15,03-04,All cities,control,174,3
+Week 15,03-04,Bengaluru,All groups,95,2
+Week 15,03-04,Bengaluru,free_delivery,38,1
+Week 15,03-04,Bengaluru,control,57,1
+Week 15,03-04,Gurugram,All groups,62,0
+Week 15,03-04,Gurugram,free_delivery,33,0
+Week 15,03-04,Gurugram,control,29,0
+Week 15,03-04,Hyderabad,All groups,61,1
+Week 15,03-04,Hyderabad,free_delivery,31,0
+Week 15,03-04,Hyderabad,control,30,1
+Week 15,03-04,Mumbai,All groups,103,1
+Week 15,03-04,Mumbai,free_delivery,45,0
+Week 15,03-04,Mumbai,control,58,1
+Week 15,Morning 06-12,All cities,All groups,3617,201
+Week 15,Morning 06-12,All cities,free_delivery,1912,104
+Week 15,Morning 06-12,All cities,control,1705,97
+Week 15,Morning 06-12,Bengaluru,All groups,1235,70
+Week 15,Morning 06-12,Bengaluru,free_delivery,676,38
+Week 15,Morning 06-12,Bengaluru,control,559,32
+Week 15,Morning 06-12,Gurugram,All groups,650,34
+Week 15,Morning 06-12,Gurugram,free_delivery,344,18
+Week 15,Morning 06-12,Gurugram,control,306,16
+Week 15,Morning 06-12,Hyderabad,All groups,636,43
+Week 15,Morning 06-12,Hyderabad,free_delivery,325,24
+Week 15,Morning 06-12,Hyderabad,control,311,19
+Week 15,Morning 06-12,Mumbai,All groups,1096,54
+Week 15,Morning 06-12,Mumbai,free_delivery,567,24
+Week 15,Morning 06-12,Mumbai,control,529,30
+Week 15,Afternoon 12-18,All cities,All groups,5457,614
+Week 15,Afternoon 12-18,All cities,free_delivery,2738,329
+Week 15,Afternoon 12-18,All cities,control,2719,285
+Week 15,Afternoon 12-18,Bengaluru,All groups,1895,211
+Week 15,Afternoon 12-18,Bengaluru,free_delivery,976,114
+Week 15,Afternoon 12-18,Bengaluru,control,919,97
+Week 15,Afternoon 12-18,Gurugram,All groups,973,97
+Week 15,Afternoon 12-18,Gurugram,free_delivery,490,50
+Week 15,Afternoon 12-18,Gurugram,control,483,47
+Week 15,Afternoon 12-18,Hyderabad,All groups,953,113
+Week 15,Afternoon 12-18,Hyderabad,free_delivery,461,63
+Week 15,Afternoon 12-18,Hyderabad,control,492,50
+Week 15,Afternoon 12-18,Mumbai,All groups,1636,193
+Week 15,Afternoon 12-18,Mumbai,free_delivery,811,102
+Week 15,Afternoon 12-18,Mumbai,control,825,91
+Week 15,Evening 18-24,All cities,All groups,6987,926
+Week 15,Evening 18-24,All cities,free_delivery,3534,492
+Week 15,Evening 18-24,All cities,control,3453,434
+Week 15,Evening 18-24,Bengaluru,All groups,2369,290
+Week 15,Evening 18-24,Bengaluru,free_delivery,1204,157
+Week 15,Evening 18-24,Bengaluru,control,1165,133
+Week 15,Evening 18-24,Gurugram,All groups,1234,172
+Week 15,Evening 18-24,Gurugram,free_delivery,608,87
+Week 15,Evening 18-24,Gurugram,control,626,85
+Week 15,Evening 18-24,Hyderabad,All groups,1215,155
+Week 15,Evening 18-24,Hyderabad,free_delivery,617,76
+Week 15,Evening 18-24,Hyderabad,control,598,79
+Week 15,Evening 18-24,Mumbai,All groups,2169,309
+Week 15,Evening 18-24,Mumbai,free_delivery,1105,172
+Week 15,Evening 18-24,Mumbai,control,1064,137
+Week 16,All hours,All cities,All groups,15521,4469
+Week 16,All hours,All cities,free_delivery,7778,2240
+Week 16,All hours,All cities,control,7743,2229
+Week 16,All hours,Bengaluru,All groups,5250,1494
+Week 16,All hours,Bengaluru,free_delivery,2641,755
+Week 16,All hours,Bengaluru,control,2609,739
+Week 16,All hours,Gurugram,All groups,2785,780
+Week 16,All hours,Gurugram,free_delivery,1383,391
+Week 16,All hours,Gurugram,control,1402,389
+Week 16,All hours,Hyderabad,All groups,2753,810
+Week 16,All hours,Hyderabad,free_delivery,1350,376
+Week 16,All hours,Hyderabad,control,1403,434
+Week 16,All hours,Mumbai,All groups,4733,1385
+Week 16,All hours,Mumbai,free_delivery,2404,718
+Week 16,All hours,Mumbai,control,2329,667
+Week 16,Night 00-04,All cities,All groups,2959,512
+Week 16,Night 00-04,All cities,free_delivery,1461,280
+Week 16,Night 00-04,All cities,control,1498,232
+Week 16,Night 00-04,Bengaluru,All groups,1011,180
+Week 16,Night 00-04,Bengaluru,free_delivery,487,89
+Week 16,Night 00-04,Bengaluru,control,524,91
+Week 16,Night 00-04,Gurugram,All groups,519,91
+Week 16,Night 00-04,Gurugram,free_delivery,259,52
+Week 16,Night 00-04,Gurugram,control,260,39
+Week 16,Night 00-04,Hyderabad,All groups,505,74
+Week 16,Night 00-04,Hyderabad,free_delivery,254,38
+Week 16,Night 00-04,Hyderabad,control,251,36
+Week 16,Night 00-04,Mumbai,All groups,924,167
+Week 16,Night 00-04,Mumbai,free_delivery,461,101
+Week 16,Night 00-04,Mumbai,control,463,66
+Week 16,Day 06-24,All cities,All groups,13477,3430
+Week 16,Day 06-24,All cities,free_delivery,6787,1695
+Week 16,Day 06-24,All cities,control,6690,1735
+Week 16,Day 06-24,Bengaluru,All groups,4549,1130
+Week 16,Day 06-24,Bengaluru,free_delivery,2311,575
+Week 16,Day 06-24,Bengaluru,control,2238,555
+Week 16,Day 06-24,Gurugram,All groups,2426,600
+Week 16,Day 06-24,Gurugram,free_delivery,1209,292
+Week 16,Day 06-24,Gurugram,control,1217,308
+Week 16,Day 06-24,Hyderabad,All groups,2405,632
+Week 16,Day 06-24,Hyderabad,free_delivery,1168,288
+Week 16,Day 06-24,Hyderabad,control,1237,344
+Week 16,Day 06-24,Mumbai,All groups,4097,1068
+Week 16,Day 06-24,Mumbai,free_delivery,2099,540
+Week 16,Day 06-24,Mumbai,control,1998,528
+Week 16,00-01,All cities,All groups,1396,97
+Week 16,00-01,All cities,free_delivery,667,48
+Week 16,00-01,All cities,control,729,49
+Week 16,00-01,Bengaluru,All groups,472,38
+Week 16,00-01,Bengaluru,free_delivery,220,17
+Week 16,00-01,Bengaluru,control,252,21
+Week 16,00-01,Gurugram,All groups,235,15
+Week 16,00-01,Gurugram,free_delivery,117,7
+Week 16,00-01,Gurugram,control,118,8
+Week 16,00-01,Hyderabad,All groups,230,13
+Week 16,00-01,Hyderabad,free_delivery,103,7
+Week 16,00-01,Hyderabad,control,127,6
+Week 16,00-01,Mumbai,All groups,459,31
+Week 16,00-01,Mumbai,free_delivery,227,17
+Week 16,00-01,Mumbai,control,232,14
+Week 16,01-02,All cities,All groups,990,46
+Week 16,01-02,All cities,free_delivery,514,27
+Week 16,01-02,All cities,control,476,19
+Week 16,01-02,Bengaluru,All groups,345,17
+Week 16,01-02,Bengaluru,free_delivery,169,10
+Week 16,01-02,Bengaluru,control,176,7
+Week 16,01-02,Gurugram,All groups,164,10
+Week 16,01-02,Gurugram,free_delivery,88,5
+Week 16,01-02,Gurugram,control,76,5
+Week 16,01-02,Hyderabad,All groups,165,5
+Week 16,01-02,Hyderabad,free_delivery,95,4
+Week 16,01-02,Hyderabad,control,70,1
+Week 16,01-02,Mumbai,All groups,316,14
+Week 16,01-02,Mumbai,free_delivery,162,8
+Week 16,01-02,Mumbai,control,154,6
+Week 16,02-03,All cities,All groups,632,15
+Week 16,02-03,All cities,free_delivery,326,10
+Week 16,02-03,All cities,control,306,5
+Week 16,02-03,Bengaluru,All groups,227,7
+Week 16,02-03,Bengaluru,free_delivery,110,4
+Week 16,02-03,Bengaluru,control,117,3
+Week 16,02-03,Gurugram,All groups,127,1
+Week 16,02-03,Gurugram,free_delivery,67,0
+Week 16,02-03,Gurugram,control,60,1
+Week 16,02-03,Hyderabad,All groups,103,3
+Week 16,02-03,Hyderabad,free_delivery,52,2
+Week 16,02-03,Hyderabad,control,51,1
+Week 16,02-03,Mumbai,All groups,175,4
+Week 16,02-03,Mumbai,free_delivery,97,4
+Week 16,02-03,Mumbai,control,78,0
+Week 16,03-04,All cities,All groups,341,11
+Week 16,03-04,All cities,free_delivery,173,5
+Week 16,03-04,All cities,control,168,6
+Week 16,03-04,Bengaluru,All groups,110,4
+Week 16,03-04,Bengaluru,free_delivery,57,1
+Week 16,03-04,Bengaluru,control,53,3
+Week 16,03-04,Gurugram,All groups,64,2
+Week 16,03-04,Gurugram,free_delivery,31,0
+Week 16,03-04,Gurugram,control,33,2
+Week 16,03-04,Hyderabad,All groups,63,2
+Week 16,03-04,Hyderabad,free_delivery,33,1
+Week 16,03-04,Hyderabad,control,30,1
+Week 16,03-04,Mumbai,All groups,104,3
+Week 16,03-04,Mumbai,free_delivery,52,3
+Week 16,03-04,Mumbai,control,52,0
+Week 16,Morning 06-12,All cities,All groups,3578,250
+Week 16,Morning 06-12,All cities,free_delivery,1750,116
+Week 16,Morning 06-12,All cities,control,1828,134
+Week 16,Morning 06-12,Bengaluru,All groups,1209,77
+Week 16,Morning 06-12,Bengaluru,free_delivery,591,35
+Week 16,Morning 06-12,Bengaluru,control,618,42
+Week 16,Morning 06-12,Gurugram,All groups,652,40
+Week 16,Morning 06-12,Gurugram,free_delivery,320,19
+Week 16,Morning 06-12,Gurugram,control,332,21
+Week 16,Morning 06-12,Hyderabad,All groups,666,49
+Week 16,Morning 06-12,Hyderabad,free_delivery,313,18
+Week 16,Morning 06-12,Hyderabad,control,353,31
+Week 16,Morning 06-12,Mumbai,All groups,1051,84
+Week 16,Morning 06-12,Mumbai,free_delivery,526,44
+Week 16,Morning 06-12,Mumbai,control,525,40
+Week 16,Afternoon 12-18,All cities,All groups,5560,568
+Week 16,Afternoon 12-18,All cities,free_delivery,2824,276
+Week 16,Afternoon 12-18,All cities,control,2736,292
+Week 16,Afternoon 12-18,Bengaluru,All groups,1858,199
+Week 16,Afternoon 12-18,Bengaluru,free_delivery,958,104
+Week 16,Afternoon 12-18,Bengaluru,control,900,95
+Week 16,Afternoon 12-18,Gurugram,All groups,997,92
+Week 16,Afternoon 12-18,Gurugram,free_delivery,517,42
+Week 16,Afternoon 12-18,Gurugram,control,480,50
+Week 16,Afternoon 12-18,Hyderabad,All groups,974,100
+Week 16,Afternoon 12-18,Hyderabad,free_delivery,466,42
+Week 16,Afternoon 12-18,Hyderabad,control,508,58
+Week 16,Afternoon 12-18,Mumbai,All groups,1731,177
+Week 16,Afternoon 12-18,Mumbai,free_delivery,883,88
+Week 16,Afternoon 12-18,Mumbai,control,848,89
+Week 16,Evening 18-24,All cities,All groups,6914,885
+Week 16,Evening 18-24,All cities,free_delivery,3483,447
+Week 16,Evening 18-24,All cities,control,3431,438
+Week 16,Evening 18-24,Bengaluru,All groups,2300,303
+Week 16,Evening 18-24,Bengaluru,free_delivery,1185,162
+Week 16,Evening 18-24,Bengaluru,control,1115,141
+Week 16,Evening 18-24,Gurugram,All groups,1236,155
+Week 16,Evening 18-24,Gurugram,free_delivery,599,73
+Week 16,Evening 18-24,Gurugram,control,637,82
+Week 16,Evening 18-24,Hyderabad,All groups,1248,159
+Week 16,Evening 18-24,Hyderabad,free_delivery,612,71
+Week 16,Evening 18-24,Hyderabad,control,636,88
+Week 16,Evening 18-24,Mumbai,All groups,2130,268
+Week 16,Evening 18-24,Mumbai,free_delivery,1087,141
+Week 16,Evening 18-24,Mumbai,control,1043,127
