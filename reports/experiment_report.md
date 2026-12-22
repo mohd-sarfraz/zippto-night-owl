@@ -25,9 +25,9 @@ Size, past ordering and city are balanced. Account age differs by about 3 days o
 | Contribution per night order (before store cost) | ₹37.26 | ₹61.99 | | | |
 | **Contribution per assigned user (before store cost)** | ₹27.82 | ₹40.30 | **-₹12.48** | -₹14.16 to -₹10.80 | 5.5e-48 |
 
-**What this says.** Free delivery did not get more people to try night delivery (conversion is not different). It made the people who already used it order more often. Basket size did not change.
+**What this says.** Free delivery did not produce a detectable increase in the share of users who try night delivery (the difference is within chance). It made the people who already used it order more often. Basket size did not change.
 
-**Why margin falls.** Per user, the extra orders add about ₹6.19, but the waived fee costs about ₹18.67 (0.7467 orders x ₹25). Net: -₹12.48 per assigned user. (These two pieces are derived from the table above.) To pay for the fee waiver, free delivery would need roughly 0.30 extra night orders per user; it produced 0.0966.
+**Why margin falls.** Per user, the extra orders add about ₹6.19, but the waived fee costs about ₹18.67 (0.7467 orders x ₹25). Net: -₹12.48 per assigned user. (These two pieces are derived from the table above.) For free delivery to match the control group's contribution, each assigned user would need to place about 1.08 night orders (a 66% lift), because each free-delivery order earns only ₹37.26. It produced 0.7467 orders per user (a 14.85% lift).
 
 ## 3. Novelty effect
 
@@ -51,4 +51,4 @@ Control stays flat while the free group falls towards it. In a regression with a
 
 ## 5. Conclusion
 
-Free delivery raises night order frequency in the short run (+14.85%), but the effect fades by week 16, brings in no new night users, and reduces contribution by about ₹12.48 per assigned user. Evidence favours ending the fee waiver.
+Free delivery raises night order frequency in the short run (+14.85%), but the effect fades by week 16, shows no detectable increase in the number of users who try night delivery, and reduces contribution by about ₹12.48 per assigned user. Evidence favours ending the fee waiver.
